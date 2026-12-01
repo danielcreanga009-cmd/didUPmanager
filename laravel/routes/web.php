@@ -17,6 +17,8 @@ Route::middleware('auth')->group(function () {
 
     Route::get('/api/voti', [VotiController::class, 'getVoti']);
 
+    Route::get('/voti/esporta/mensile', [VotiController::class, 'esportaVotiMensili'])->name('voti.esporta.mensile');
+
     Route::get('/voti/{materia}', [VotiController::class, 'votiMateria']);
 
     Route::get('/api/voti/{materia}', [VotiController::class, 'getVotiMateria']);

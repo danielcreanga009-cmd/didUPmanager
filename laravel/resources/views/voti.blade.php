@@ -25,6 +25,12 @@
                 <div class="selettore-periodo">
                     @include('partials.periodo')
                 </div>
+
+                <form class="esporta-voti" action="{{ route('voti.esporta.mensile') }}" method="get">
+                    <label for="mese-esportazione">Esporta mese</label>
+                    <input id="mese-esportazione" name="mese" type="month" value="{{ now()->format('Y-m') }}" required>
+                    <button type="submit">Scarica Excel</button>
+                </form>
             </div>
 
             <button class="apri-materie" type="button" aria-expanded="false" aria-controls="overlay-materie">

@@ -77,6 +77,48 @@ h2 {
     font: inherit;
 }
 
+.esporta-voti {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.esporta-voti label {
+    color: #475569;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.esporta-voti input,
+.esporta-voti button {
+    min-height: 40px;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.esporta-voti input {
+    color: #1f2937;
+    background: #fff;
+}
+
+.esporta-voti button {
+    color: #fff;
+    background: #2563eb;
+    border-color: #2563eb;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.esporta-voti button:hover,
+.esporta-voti button:focus-visible {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
 /* Pagina della singola materia */
 .intestazione-materia {
     display: grid;
@@ -704,6 +746,12 @@ h2 {
 
     .selettore-periodo select {
         width: 100%;
+    }
+
+    .esporta-voti {
+        width: 100%;
+        align-items: stretch;
+        flex-direction: column;
     }
 
     .intestazione-materia {
