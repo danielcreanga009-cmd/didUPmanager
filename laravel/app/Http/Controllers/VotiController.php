@@ -19,7 +19,7 @@ class VotiController extends Controller
 {
     public function voti()
     {
-        $materie = Materia::all();
+        $materie = Materia::where('user_id', auth()->id())->get();
 
         return view('voti', compact('materie'));
     }
@@ -27,7 +27,9 @@ class VotiController extends Controller
     public function getVoti(Request $request)
     {
         $periodo = $this->getPeriodo($request);
-        $query = Voto::with('materia');
+        $query = Voto::with('materia')
+            ->where('user_id', auth()->id())
+            ->whereHas('materia', fn ($query) => $query->where('user_id', auth()->id()));
         $this->applicaFiltroPeriodo($query, $periodo);
 
         $voti = $query->orderBy('data', 'desc')->get();
@@ -37,8 +39,9 @@ class VotiController extends Controller
 
     public function getVotiMateria(Request $request, Materia $materia)
     {
+        abort_unless($materia->user_id !== null && (string) $materia->user_id === (string) auth()->id(), 404);
         $periodo = $this->getPeriodo($request);
-        $query = Voto::where('materia_id', $materia->id);
+        $query = Voto::where('user_id', auth()->id())->where('materia_id', $materia->id);
         $this->applicaFiltroPeriodo($query, $periodo);
 
         $voti = $query->orderBy('data', 'desc')->get();
@@ -48,6 +51,7 @@ class VotiController extends Controller
 
     public function votiMateria(Materia $materia)
     {
+        abort_unless($materia->user_id !== null && (string) $materia->user_id === (string) auth()->id(), 404);
         return view('votiMateria', compact('materia'));
     }
 
@@ -61,6 +65,8 @@ class VotiController extends Controller
 
         [$anno, $numeroMese] = array_map('intval', explode('-', $mese));
         $voti = Voto::with('materia')
+            ->where('user_id', auth()->id())
+            ->whereHas('materia', fn ($query) => $query->where('user_id', auth()->id()))
             ->whereYear('data', $anno)
             ->whereMonth('data', $numeroMese)
             ->orderBy('data')

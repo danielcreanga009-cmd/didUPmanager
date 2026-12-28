@@ -8,6 +8,7 @@
 </head>
 <body>
     <main class="pagina-compiti">
+        <a class="torna-home" href="{{ route('welcome') }}" aria-label="Torna alla pagina principale">&larr;</a>
         <header class="intestazione-compiti">
             <div>
                 <p class="etichetta-sezione">Organizzazione</p>

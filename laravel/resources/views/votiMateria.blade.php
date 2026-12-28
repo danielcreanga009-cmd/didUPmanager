@@ -15,7 +15,7 @@
     <main class="pagina-voti pagina-materia">
 
 
-        <input class="dataMateria" type="hidden" data-id="{{$materia->id}}">
+        <input class="dataMateria" type="hidden" data-id="{{$materia->id}}" data-fa-media="{{ $materia->fa_media ? '1' : '0' }}">
 
         <header class="intestazione-materia">
             <a class="torna-ai-voti" href="{{ route('voti') }}{{ request()->has('periodo') ? '?periodo='.request()->query('periodo') : '' }}">← Tutti i voti</a>

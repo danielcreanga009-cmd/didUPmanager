@@ -1,6 +1,8 @@
 const valutazioni_salvate = document.querySelector(".valutazioni_salvate");
 const lista = document.querySelector(".lista");
-const materia = document.querySelector('.dataMateria').dataset.id;;
+const datiMateria = document.querySelector('.dataMateria').dataset;
+const materia = datiMateria.id;
+const faMedia = datiMateria.faMedia === '1';
 
 async function getData(){
 
@@ -65,12 +67,22 @@ function show_voti(voto) {
     data.textContent = voto.data;
 
     dettagli.append(data);
+    if (!faMedia) {
+        const avviso = document.createElement('span');
+        avviso.textContent = 'Non fa media';
+        dettagli.append(avviso);
+    }
     elemento.append(valore, dettagli);
     lista.append(elemento);
 }
 
 function media(voti){
     const mediaHtml = document.querySelector(".media");
+
+    if (!faMedia) {
+        mediaHtml.textContent = 'La materia non fa media.';
+        return;
+    }
 
     if (voti.length === 0) {
         mediaHtml.textContent = "Nessun voto disponibile.";

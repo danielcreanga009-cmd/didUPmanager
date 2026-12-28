@@ -76,6 +76,11 @@ function show_voti(voto) {
     data.textContent = voto.data;
 
     dettagli.append(titolo, data);
+    if (!voto.materia.fa_media) {
+        const avviso = document.createElement('span');
+        avviso.textContent = 'Non fa media';
+        dettagli.append(avviso);
+    }
     pulsante.append(valore, dettagli);
     pulsante.addEventListener("click", () => apriDialogoVoto(voto));
     elemento.append(pulsante);
@@ -108,6 +113,9 @@ function apriDialogoVoto(voto) {
     materia.textContent = voto.materia?.nome ?? "Materia non disponibile";
     data.textContent = voto.data;
     descrizione.textContent = voto.descrizione || "Nessuna descrizione disponibile.";
+    if (!voto.materia?.fa_media) {
+        descrizione.textContent += ' — Non fa media';
+    }
     commento.textContent = voto.commento || "Nessun commento disponibile.";
 
     dialogoVoto.showModal();
@@ -115,8 +123,10 @@ function apriDialogoVoto(voto) {
 
 function media(voti){
     const mediaHtml = document.querySelector(".media");
+    voti = voti.filter((voto) => voto.materia?.fa_media === true);
 
     if (voti.length === 0) {
+        mediaHtml.textContent = '—';
         return;
     }
 
@@ -134,6 +144,7 @@ function mediaMaterie(voti) {
     const medieMaterieDati = [];
 
     for (const voto of voti) {
+        if (!voto.materia?.fa_media) continue;
         const id = voto.materia_id;
 
         if (!datiMaterie[id]) {
@@ -178,7 +189,8 @@ function mediaMedie(voti){
     let sum = 0;
     let i=0;
 
-    if (voti.length === 0) {
+    if (medie.length === 0) {
+        mediaMedieHtml.textContent = 'Media delle medie: —';
         return;
     }
 

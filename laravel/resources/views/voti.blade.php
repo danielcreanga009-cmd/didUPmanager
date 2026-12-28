@@ -13,6 +13,7 @@
 </head>
 <body>
     <main class="pagina-voti">
+        <a class="torna-home" href="{{ route('welcome') }}" aria-label="Torna alla pagina principale">&larr;</a>
         <header class="intestazione-voti">
             <div class="titolo-pagina-voti">
                 <p class="etichetta-sezione">Dashboard scolastica</p>
@@ -20,7 +21,7 @@
             </div>
 
             <div class="area-accesso">
-                <p class="accesso-effettuato">Accesso effettuato come: Daniel</p>
+                <p class="accesso-effettuato">Accesso effettuato come: {{auth()->user()->name}}</p>
 
                 <div class="selettore-periodo">
                     @include('partials.periodo')
@@ -135,7 +136,7 @@
                 <h2>Materie</h2>
                 <ul class="materie">
                     @foreach($materie as $materia)
-                    <li class="materia"><a href="/voti/{{$materia->id}}{{ request()->has('periodo') ? '?periodo='.request()->query('periodo') : '' }}">{{$materia->nome}}</a><p data-id="{{$materia->id}}"></p></li>
+                    <li class="materia"><a href="/voti/{{$materia->id}}{{ request()->has('periodo') ? '?periodo='.request()->query('periodo') : '' }}">{{$materia->nome}}</a><p data-id="{{$materia->id}}">{{ $materia->fa_media ? '' : 'Non fa media' }}</p></li>
                     @endforeach
                 </ul>
             </aside>
@@ -173,7 +174,7 @@
 
             <ul class="materie">
                 @foreach($materie as $materia)
-                <li class="materia"><a href="/voti/{{$materia->id}}{{ request()->has('periodo') ? '?periodo='.request()->query('periodo') : '' }}">{{$materia->nome}}</a><p data-id="{{$materia->id}}"></p></li>
+                <li class="materia"><a href="/voti/{{$materia->id}}{{ request()->has('periodo') ? '?periodo='.request()->query('periodo') : '' }}">{{$materia->nome}}</a><p data-id="{{$materia->id}}">{{ $materia->fa_media ? '' : 'Non fa media' }}</p></li>
                 @endforeach
             </ul>
         </aside>

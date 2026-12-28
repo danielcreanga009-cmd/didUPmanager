@@ -21,6 +21,12 @@ async function getDatiGrafico() {
                 return;
             }
 
+            votiValidi.push(voto);
+
+            if (!voto.materia.fa_media) {
+                return;
+            }
+
             if (!mediePerMateria[nomeMateria]) {
                 mediePerMateria[nomeMateria] = {
                     totale: 0,
@@ -30,7 +36,6 @@ async function getDatiGrafico() {
 
             mediePerMateria[nomeMateria].totale += valore;
             mediePerMateria[nomeMateria].numeroVoti += 1;
-            votiValidi.push(voto);
         });
 
         const labels = Object.keys(mediePerMateria);
@@ -41,7 +46,7 @@ async function getDatiGrafico() {
         });
 
         creaGraficoMedie(labels, dati);
-        inizializzaSelettoreAndamento(votiValidi);
+        inizializzaSelettoreAndamento(votiValidi.filter((voto) => voto.materia.fa_media));
         creaGraficoDistribuzione(votiValidi);
     } catch (error) {
         console.error(error);

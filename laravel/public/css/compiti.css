@@ -17,6 +17,37 @@ body {
     padding: 36px 0 52px;
 }
 
+.torna-home {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #2563eb;
+    font-size: 1.8rem;
+    font-weight: bold;
+    line-height: 1;
+    text-decoration: none;
+    transition: color 160ms ease, transform 160ms ease;
+}
+
+.torna-home:hover {
+    color: #1d4ed8;
+    transform: translateX(-3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .torna-home {
+        transition: none;
+    }
+
+    .torna-home:hover {
+        transform: none;
+    }
+}
+
+.torna-home:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 3px;
+}
+
 /* Intestazione */
 .intestazione-compiti {
     display: flex;

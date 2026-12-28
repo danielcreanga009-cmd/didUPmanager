@@ -11,20 +11,37 @@ function creaIdentificatoreCompito(compito) {
     return createHash("sha256").update(valore).digest("hex");
 }
 
-export async function insertData(dati,db) {
+export async function insertData(dati, db, userId) {
+
+    for (const materia of dati.materie) {
+        await db.execute(
+            `INSERT INTO materie (nome, fa_media, argo_id, user_id)
+            VALUES (?, ?, ?, ?)
+            ON DUPLICATE KEY UPDATE
+                nome = VALUES(nome),
+                fa_media = VALUES(fa_media)`,
+            [
+                materia.nome,
+                materia.faMedia,
+                materia.id,
+                userId
+            ]
+        );
+    }
 
     for (const compito of dati.compiti) {
         const identificatore = creaIdentificatoreCompito(compito);
 
         const [materia] = await db.execute(
-            `SELECT id FROM materie WHERE argo_id = ?`,
-            [compito.materiaId]
+            `SELECT id FROM materie WHERE argo_id = ? AND user_id = ?`,
+            [compito.materiaId, userId]
         );
+        if (!materia.length) throw new Error('Materia del compito non trovata');
 
         await db.execute(
             `INSERT INTO compiti
-            (lezione_argo_id, materia_id, testo, data_consegna, identificatore)
-            VALUES (?, ?, ?, ?, ?)
+            (lezione_argo_id, materia_id, testo, data_consegna, identificatore, user_id)
+            VALUES (?, ?, ?, ?, ?, ?)
             ON DUPLICATE KEY UPDATE
                 materia_id = VALUES(materia_id),
                 testo = VALUES(testo),
@@ -34,21 +51,23 @@ export async function insertData(dati,db) {
                 materia[0].id,
                 compito.testo,
                 compito.dataConsegna,
-                identificatore
+                identificatore,
+                userId
             ]
         );
     }
 
     for (const voto of dati.voti) {
         const [materia] = await db.execute(
-            `SELECT id FROM materie WHERE argo_id = ?`,
-            [voto.materiaId]
+            `SELECT id FROM materie WHERE argo_id = ? AND user_id = ?`,
+            [voto.materiaId, userId]
         );
+        if (!materia.length) throw new Error('Materia del voto non trovata');
 
         await db.execute(
             `INSERT INTO voti
-            (materia_id, data, voto_argo_id, commento, descrizione, valore)
-            VALUES (?, ?, ?, ?, ?, ?)
+            (materia_id, data, voto_argo_id, commento, descrizione, valore, user_id)
+            VALUES (?, ?, ?, ?, ?, ?, ?)
             ON DUPLICATE KEY UPDATE
             materia_id = VALUES(materia_id),
             data = VALUES(data),
@@ -62,7 +81,8 @@ export async function insertData(dati,db) {
                 voto.id,
                 voto.commento,
                 voto.descrizione ?? null,
-                voto.valore
+                voto.valore,
+                userId
             ]
         );
 

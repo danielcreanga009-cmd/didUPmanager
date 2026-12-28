@@ -8,7 +8,9 @@ class CompitiController extends Controller
 {
     public function compiti()
     {
-        $compiti = Compito::where('data_consegna', '>', now()->toDateString())
+        $compiti = Compito::where('user_id', auth()->id())
+            ->whereHas('materia', fn ($query) => $query->where('user_id', auth()->id()))
+            ->where('data_consegna', '>', now()->toDateString())
             ->orderBy('data_consegna')
             ->with('materia')
             ->get();
@@ -18,6 +20,7 @@ class CompitiController extends Controller
 
     private function eliminaCompitiVecchi()
     {
-        Compito::where('data_consegna', '<', now()->toDateString())->delete();
+        Compito::where('user_id', auth()->id())
+            ->where('data_consegna', '<', now()->toDateString())->delete();
     }
 }

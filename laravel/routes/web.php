@@ -23,6 +23,9 @@ Route::middleware('auth')->group(function () {
 
     Route::get('/api/voti/{materia}', [VotiController::class, 'getVotiMateria']);
 
+    Route::get('/logout', [AuthController::class, 'logout'])->name('logout');
+
+
 });
 
 

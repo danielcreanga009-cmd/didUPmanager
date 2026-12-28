@@ -13,6 +13,16 @@
             "frequenzaOnLine": false,
             "datEvento": "2026-09-25",
             "operazione": "I"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075344620D0C74E17CC1A9C8F6C11116F7C2367FBA619EB0332D4F144AF152C22A91CCB39C043DBD2D32D15987D7C5F6D8FB978063A4FF49DC28FE1A8D442C63ECC97",
+            "data": "2026-12-03",
+            "descrizione": "Giochi di archimede",
+            "docente": "R. DI STEFANO",
+            "nota": " dalle 12:00 alle 13:10",
+            "frequenzaOnLine": false,
+            "datEvento": "2026-12-03",
+            "operazione": "I"
           }
         ],
         "msg": "",
@@ -206,10 +216,11 @@
             "chiave": "CONSIGLIO_DI_CLASSE"
           }
         ],
-        "mediaGenerale": 8.18,
+        "mediaGenerale": 8.19,
         "mediaPerMese": {
           "10": 8.233334,
-          "11": 8.15
+          "11": 8.178333,
+          "12": 8.185833
         },
         "listaMaterie": [
           {
@@ -353,6 +364,54 @@
         ],
         "promemoria": [
           {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA23E87C5DE0E05969B6B991989438AA51D391840534ED221914E9804831DE4C74016CFA0CDBCA2E6C990967F505D5242AD",
+            "desAnnotazioni": "Recupero per gli assenti della verifica scritta ",
+            "oraInizio": "10:10",
+            "oraFine": "11:10",
+            "flgVisibileFamiglia": "S",
+            "datGiorno": "2026-12-22",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE8556434E56CBCFA90AA46ACF73E58E0D6B54A",
+            "docente": "S. BACCELLA",
+            "operazione": "I",
+            "datEvento": "2026-12-22"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA23E87C5DE0E05969B6B991989438AA51D9E0DE344FB9A6CADBC0CF3C1AD9DD60516CFA0CDBCA2E6C990967F505D5242AD",
+            "desAnnotazioni": "Verifica scritta sul capitolo 4",
+            "oraInizio": "11:00",
+            "oraFine": "12:00",
+            "flgVisibileFamiglia": "S",
+            "datGiorno": "2026-12-19",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564559C253DC70614EEF831A0771B06CA62",
+            "docente": "M. DE FELICIS",
+            "operazione": "I",
+            "datEvento": "2026-12-19"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA23E87C5DE0E05969B6B991989438AA51D90FC81816DD91634B452191459C0D58E16CFA0CDBCA2E6C990967F505D5242AD",
+            "desAnnotazioni": "Compito scritto di matematica",
+            "oraInizio": "08:10",
+            "oraFine": "10:00",
+            "flgVisibileFamiglia": "S",
+            "datGiorno": "2026-12-18",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564EA44476D18FADFA0C80896A1157C8DD6",
+            "docente": "R. MORO",
+            "operazione": "I",
+            "datEvento": "2026-12-18"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA23E87C5DE0E05969B6B991989438AA51D90FC81816DD91634B452191459C0D58E301D557E1CCB53DC17D56C23453F84B8",
+            "desAnnotazioni": "verifica scritta per alunni assenti (C.D e R.G.)",
+            "oraInizio": "00:00",
+            "oraFine": "00:00",
+            "flgVisibileFamiglia": "S",
+            "datGiorno": "2026-12-18",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564E1AE86ACA7B1C390FE5228F311170AD5",
+            "docente": "M. ROTELLINI",
+            "operazione": "I",
+            "datEvento": "2026-12-18"
+          },
+          {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA23E87C5DE0E05969B6B991989438AA51D4D274FB6427DBB9569F74AFA320FCD0016CFA0CDBCA2E6C990967F505D5242AD",
             "desAnnotazioni": "Verifica scritta",
             "oraInizio": "08:10",
@@ -387,6 +446,18 @@
             "docente": "M. ROTELLINI",
             "operazione": "I",
             "datEvento": "2026-12-11"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA23E87C5DE0E05969B6B991989438AA51DDACB41B49AAD72BCE72A52E688CAB1A016CFA0CDBCA2E6C990967F505D5242AD",
+            "desAnnotazioni": "Verifica scritta di fisica concordata con la classe in data 2/12. Argomenti: forme di propagazione del calore, primo principio della termodinamica.",
+            "oraInizio": "12:00",
+            "oraFine": "13:10",
+            "flgVisibileFamiglia": "S",
+            "datGiorno": "2026-12-10",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564957AD9ABC36E2B3A697184F14070AA8F",
+            "docente": "C. MUCCIANTE",
+            "operazione": "I",
+            "datEvento": "2026-12-10"
           },
           {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA23E87C5DE0E05969B6B991989438AA51DE767800E4D704934B383F881E741302316CFA0CDBCA2E6C990967F505D5242AD",
@@ -571,28 +642,148 @@
         ],
         "bacheca": [
           {
-            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DFE347218317232D19BAEAE66DD6FFB9E",
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DB0367A03F8DED3C3AE6018B75683C5C4",
             "categoria": "Avviso Vicepresidenza",
-            "messaggio": "Care studentesse e cari studenti,\ndesideriamo complimentarci per l’entusiasmo e l’energia con cui avete accolto il nostro primo Christmas Contest! Abbiamo particolarmente apprezzato l’originalità delle vostre decorazioni e la grande attenzione dedicata al riciclo e alla sostenibilità.\nCiò che, però, ci ha reso più orgogliosi è stato vedere l’ottimo lavoro di squadra e la collaborazione nata all’interno delle classi.\nGiovedì 3 dicembre verranno decretati ufficialmente il 1°, 2° e 3° posto e, ai primi classificati, verrà svelato il vantaggio conquistato.\nGrazie per aver reso la nostra scuola ancora più speciale e…in bocca al lupo!\n Il Dirigente Scolastico ",
+            "messaggio": "Si comunica che, come nel precedente anno scolastico, l’Assessorato alla Cultura della Regione Abruzzo ha previsto la donazione di 40 abbonamenti per la Stagione Teatrale 2027 del Teatro Stabile d’Abruzzo, da destinare alle scuole secondarie di secondo grado della Città dell’Aquila (10 abbonamenti per ogni istituzione scolastica). L’iniziativa è riservata esclusivamente alle recite pomeridiane del Turno D della Stagione Teatrale Aquilana, per un totale di 8 titoli in cartellone (si allega, a tal proposito, la locandina della Stagione Teatrale 2027).\nGli studenti interessati potranno richiedere gli abbonamenti compilando il modulo Google disponibile all’indirizzo https://forms.gle/tPSt59PABZLgkyXa8, specificando gli spettacoli a cui siano interessati. Ciascuno studente potrà indicare al massimo tre spettacoli, specificando l’ordine di preferenza. Gli abbonamenti verranno assegnati tenendo conto della data di compilazione dei moduli Google e delle preferenze indicate, cercando di soddisfare la platea più ampia possibile di partecipanti. Il modulo Google andrà compilato entro e non oltre lunedì 4 gennaio 2027.\nSi ringrazia per la collaborazione.",
+            "autore": "G. PACIFICO",
+            "data": "2026-12-21",
+            "dataScadenza": "2027-01-10",
+            "url": "https://forms.gle/tPSt59PABZLgkyXa8",
+            "isPresaVisione": false,
+            "isPresaAdesioneConfermata": false,
+            "adRichiesta": false,
+            "pvRichiesta": true,
+            "listaAllegati": [
+              {
+                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D3C2BA92E611BDD036393206A029741350A9F002A8910775AF650CEBEF0BFD5EB",
+                "url": "https://s3.eu-south-1.amazonaws.com/produzione-eu-south-1-files-repo",
+                "path": "SS27735/WSX/BACHECA/2026/12/f78cbbee-5b7d-4fa8-a2a1-54cbf55df9a6",
+                "descrizioneFile": "",
+                "nomeFile": "TSA-Locandina-stagione-aquilana-2027.pdf"
+              }
+            ],
+            "operazione": "I",
+            "datEvento": "2026-12-21"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DD1F9E447CA36BD781C8EE9CF9AFDEB62",
+            "categoria": "Avviso Vicepresidenza",
+            "messaggio": "Si ricorda che gli studenti minorenni potranno uscire prima del termine dell’orario di lezione, a fronte di documentate esigenze, da giustificare sul registro elettronico, solo se prelevati a scuola da un genitore o da un adulto conosciuto e a ciò delegato dal genitore. La delega va inviata all’indirizzo aqis01800q@istruzione.it, corredata dal documento di riconoscimento del genitore o di chi ne fa le veci e dal documento di riconoscimento della persona delegata. L’uscita anticipata dovrà essere autorizzata dalla Presidenza o dalla Vicepresidenza.\nGli studenti maggiorenni potranno uscire prima del termine dell’orario di lezione, a fronte di documentate esigenze, da giustificare sul registro elettronico, anche senza essere prelevati a scuola da un genitore o da un adulto conosciuto e a ciò delegato. L’uscita anticipata dovrà comunque essere autorizzata dalla Presidenza o dalla Vicepresidenza.\nSi ringrazia per la collaborazione.",
+            "autore": "G. PACIFICO",
+            "data": "2026-12-21",
+            "dataScadenza": "2027-06-30",
+            "url": "",
+            "isPresaVisione": false,
+            "isPresaAdesioneConfermata": false,
+            "adRichiesta": false,
+            "pvRichiesta": true,
+            "listaAllegati": [],
+            "operazione": "I",
+            "datEvento": "2026-12-21"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D03568532452E5217736E6DFAEB70B104",
+            "categoria": "Avviso Vicepresidenza",
+            "messaggio": "Si riporta di seguito il calendario degli appuntamenti laboratoriali (facoltativi) legati al “Premio Asimov” 2027, tenuti dalla professoressa Maura Rotellini nel mese di gennaio.\nGli incontri sono indipendenti tra loro; è quindi possibile partecipare anche a un singolo appuntamento, in base ai propri impegni.\nCalendario degli incontri\n• Giovedì 14 gennaio 2027, dalle ore 13:45 alle ore 15:15 - Aula 16 (Piano primo Corpo D)\n• Giovedì 21 gennaio 2027, dalle ore 13:45 alle ore 15:15 - Aula 16 (Piano primo Corpo D)\n• Giovedì 28 gennaio 2027, dalle ore 13:45 alle ore 15:15 - Aula 16 (Piano primo Corpo D)\nPer una migliore organizzazione logistica, si richiede la prenotazione del posto, indicando NOME, COGNOME, CLASSE e GIORNO in cui si è interessati a partecipare, all'indirizzo email maura.rotellini@bafileaq.com.\nL'alunno che segnala la propria presenza, può inserire anche i nominativi dei suoi compagni di classe interessati a partecipare.\nSi ringrazia per la collaborazione.",
+            "autore": "G. PACIFICO",
+            "data": "2026-12-18",
+            "dataScadenza": "2027-01-31",
+            "url": "",
+            "isPresaVisione": false,
+            "isPresaAdesioneConfermata": false,
+            "adRichiesta": false,
+            "pvRichiesta": true,
+            "listaAllegati": [],
+            "operazione": "I",
+            "datEvento": "2026-12-18"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D44F50C743CCB171AF893BA40832AD013",
+            "categoria": "Avvisi",
+            "messaggio": "Annullamento incontro Olimpiadi della Maatematica - 21.12.2026.",
+            "autore": "Direzione/Segreteria",
+            "data": "2026-12-18",
+            "dataScadenza": "2027-08-31",
+            "url": "",
+            "isPresaVisione": false,
+            "isPresaAdesioneConfermata": false,
+            "adRichiesta": false,
+            "pvRichiesta": true,
+            "listaAllegati": [
+              {
+                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DB5EF6FA07A973E16401A885C314E4A680A9F002A8910775AF650CEBEF0BFD5EB",
+                "url": "https://s3.eu-south-1.amazonaws.com/produzione-eu-south-1-files-repo",
+                "path": "SS27735/WSX/BACHECA/2026/12/e65e79a6-21d3-4382-bccc-cafbf4f3f8b3",
+                "nomeFile": "Annullamento incontro Olimpiadi della matematica.pdf"
+              },
+              {
+                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DB5EF6FA07A973E16401A885C314E4A685F25361889BD3C4ABEA274BD8746FB8F",
+                "url": "https://s3.eu-south-1.amazonaws.com/produzione-eu-south-1-files-repo",
+                "path": "SS27735/WSX/BACHECA/2026/12/5c1fe723-c44f-4daf-867e-544d5e23a4a9",
+                "nomeFile": "timbro_Annullamento incontro Olimpiadi della matematica.pdf"
+              }
+            ],
+            "operazione": "I",
+            "datEvento": "2026-12-18"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D21E5A39D873473A0575E7C188CAC9824",
+            "categoria": "Avvisi",
+            "messaggio": "Avviso campionati di fisica - gara primo livello - 16.12.2026 - classi 4^ e classi 5^ Liceo Scientifico",
+            "autore": "Direzione/Segreteria",
+            "data": "2026-12-15",
+            "dataScadenza": "2027-08-31",
+            "url": "",
+            "isPresaVisione": false,
+            "isPresaAdesioneConfermata": false,
+            "adRichiesta": false,
+            "pvRichiesta": true,
+            "listaAllegati": [
+              {
+                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DDE910752E7FBAFC8147D0A0BA1C65F4A0A9F002A8910775AF650CEBEF0BFD5EB",
+                "url": "https://s3.eu-south-1.amazonaws.com/produzione-eu-south-1-files-repo",
+                "path": "SS27735/WSX/BACHECA/2026/12/446ddf3d-a96e-428b-bb86-d269123dc2ce",
+                "nomeFile": "Campionati di Fisica – Gara primo livello – 16.12.2026.pdf"
+              },
+              {
+                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DDE910752E7FBAFC8147D0A0BA1C65F4A5F25361889BD3C4ABEA274BD8746FB8F",
+                "url": "https://s3.eu-south-1.amazonaws.com/produzione-eu-south-1-files-repo",
+                "path": "SS27735/WSX/BACHECA/2026/12/31f71bb3-f0b3-4186-a87e-e0c78f96ae98",
+                "nomeFile": "timbro_Campionati di Fisica – Gara primo livello – 16.12.2026.pdf"
+              },
+              {
+                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DDE910752E7FBAFC8147D0A0BA1C65F4AF6CD6E82E18F9619DB1796F2CE4ECBB3",
+                "url": "https://s3.eu-south-1.amazonaws.com/produzione-eu-south-1-files-repo",
+                "path": "SS27735/WSX/BACHECA/2026/12/13892dcc-7b13-4d05-a985-5dd8f942f5cd",
+                "nomeFile": "ALLEGATO ALUNNI PARTECIPANTI CAMPIONATI DI FISICA.pdf"
+              }
+            ],
+            "operazione": "I",
+            "datEvento": "2026-12-15"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D05607AAC83FB0DD3A2701754FF6D3257",
+            "categoria": "Avviso Vicepresidenza",
+            "messaggio": "Si comunica alle famiglie e agli studenti interessati che, contrariamente a quanto indicato nella comunicazione del 20/09/2026, il pagamento della tassa d’esame per il conseguimento delle certificazioni Cambridge B1 e B2 è stato posticipato al mese di gennaio.\nSarà cura della scuola fornire una successiva comunicazione non appena la tassa d’esame sarà caricata sul Registro Elettronico, indicando le modalità e i termini per effettuare il pagamento.\nSi ricorda, invece, che entro la fine dell’anno è necessario provvedere al versamento del contributo volontario, finalizzato a sostenere e migliorare l’offerta formativa della scuola, contribuendo alla realizzazione e al potenziamento delle attività e dei progetti rivolti agli studenti.\nSi ringrazia per la collaborazione.",
             "autore": "F. BUONCOMPAGNO",
-            "data": "2026-12-01",
-            "dataScadenza": "2026-12-03",
+            "data": "2026-12-11",
+            "dataScadenza": "2026-12-31",
             "url": "",
             "isPresaVisione": false,
             "isPresaAdesioneConfermata": false,
             "adRichiesta": false,
-            "pvRichiesta": true,
+            "pvRichiesta": false,
             "listaAllegati": [],
             "operazione": "I",
-            "datEvento": "2026-12-01"
+            "datEvento": "2026-12-11"
           },
           {
-            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D311D5625CCAC8D59E23F9A4735BB3A1E",
-            "categoria": "Avviso Vicepresidenza",
-            "messaggio": "Incontri pomeridiani scuola-famiglia - Orario ricevimento aggiornato al 1° dicembre 2026 e prospetto aule utilizzate dai docenti del Liceo Scientifico.",
-            "autore": "G. PACIFICO",
-            "data": "2026-12-01",
-            "dataScadenza": "2026-12-03",
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D3690173C0AB09A51AB8551139C7E4E60",
+            "categoria": "Avvisi",
+            "messaggio": "Invito all’evento inaugurale della Collezione d’Arte Contemporanea Bafile e dell’installazione “Parole di Luce” di Marco Nereo Rotelli – L’Aquila, 17 dicembre, ore 15:00 – 17:00 presso la sede dell’IIS “A. Bafile”, Via Acquasanta 16. Ore 18:00 in Piazza del Teatro, con l’attivazione dell’installazione luminosa, che resterà visibile per tutto il 2027",
+            "autore": "Direzione/Segreteria",
+            "data": "2026-12-09",
+            "dataScadenza": "2027-08-31",
             "url": "",
             "isPresaVisione": false,
             "isPresaAdesioneConfermata": false,
@@ -600,37 +791,43 @@
             "pvRichiesta": true,
             "listaAllegati": [
               {
-                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D743CF7C33316E5494BCB6E2C83D7C5DBCC5F93AB699794982184CA0A9DD1A66A",
+                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DA99F4232EA4F5F5136E6A2BFA9611AAB0A9F002A8910775AF650CEBEF0BFD5EB",
                 "url": "https://s3.eu-south-1.amazonaws.com/produzione-eu-south-1-files-repo",
-                "path": "SS27735/WSX/BACHECA/2026/12/1c6402eb-1604-4850-99ac-fcdb8551c296",
-                "descrizioneFile": "",
-                "nomeFile": "Incontri pomeridiani scuola-famiglia - Disposizione docenti biennio Liceo Scientifico 2 dicembre 2026.pdf"
+                "path": "SS27735/WSX/BACHECA/2026/12/8a3b966c-9374-4a07-b865-65e09c7aa9db",
+                "nomeFile": "timbro_INVITO COLLEZIONE PERMANENTE ARTE CONTEMPORANEA.pdf"
               },
               {
-                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D743CF7C33316E5494BCB6E2C83D7C5DB6C750322989290BD95B17F8FE866254C",
+                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DA99F4232EA4F5F5136E6A2BFA9611AAB5F25361889BD3C4ABEA274BD8746FB8F",
                 "url": "https://s3.eu-south-1.amazonaws.com/produzione-eu-south-1-files-repo",
-                "path": "SS27735/WSX/BACHECA/2026/12/1166e8d5-1091-4f9f-876c-2ab24e85023b",
-                "descrizioneFile": "",
-                "nomeFile": "Incontri pomeridiani scuola-famiglia - Disposizione docenti triennio Liceo Scientifico 3 dicembre 2026.pdf"
-              },
-              {
-                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D743CF7C33316E5494BCB6E2C83D7C5DB5C4A6A85508E5E69A26A7D55EE218ECC",
-                "url": "https://s3.eu-south-1.amazonaws.com/produzione-eu-south-1-files-repo",
-                "path": "SS27735/WSX/BACHECA/2026/12/4fabfd8a-ea2f-4365-960b-6f045eafc0e5",
-                "descrizioneFile": "",
-                "nomeFile": "Incontri pomeridiani scuola-famiglia - Orario ricevimento docenti aggiornato al 1 dicembre 2026.pdf"
+                "path": "SS27735/WSX/BACHECA/2026/12/4e430e8b-efea-4799-9676-ad50f8a9f75a",
+                "nomeFile": "INVITO COLLEZIONE PERMANENTE ARTE CONTEMPORANEA.pdf"
               }
             ],
             "operazione": "I",
-            "datEvento": "2026-12-01"
+            "datEvento": "2026-12-09"
           },
           {
-            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DEB3F8DE8B20771D27401ABF25CAD61A2",
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DC82675096C3B301CEF44C4BB535EA37E",
             "categoria": "Avviso Vicepresidenza",
-            "messaggio": "Incontri pomeridiani scuola-famiglia (2 e 3 dicembre 2026).",
+            "messaggio": "Si comunica che, a seguito della valutazione degli addobbi natalizi allestiti nell'ambito del Christmas Contest, la classifica finale risulta così articolata:\n- Liceo Artistico: 1° posto (ex aequo) classi 3A e 2A; 2° posto (ex aequo) classi 1A, 1B e 2B; 3° posto (ex aequo) classi 4A e 4B.\n- Liceo Scientifico: 1° posto (ex aequo) classi 1B e 4F; 2° posto classe 1E; 3° posto classe 1F.\nSi ringraziano tutte la classi che hanno partecipato al Christmas Contest per l'impegno, la creatività e l'entusiasmo dimostrati. Complimenti ai vincitori e a tutti i partecipanti!",
             "autore": "G. PACIFICO",
-            "data": "2026-11-28",
-            "dataScadenza": "2026-12-03",
+            "data": "2026-12-05",
+            "url": "",
+            "isPresaVisione": false,
+            "isPresaAdesioneConfermata": false,
+            "adRichiesta": false,
+            "pvRichiesta": false,
+            "listaAllegati": [],
+            "operazione": "I",
+            "datEvento": "2026-12-05"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D14BF5E617746339C2234A1414F600953",
+            "categoria": "Avviso Vicepresidenza",
+            "messaggio": "Laboratorio “Premio Asimov” 2027 – Calendario degli incontri su come redigere una recensione efficace.",
+            "autore": "G. PACIFICO",
+            "data": "2026-12-03",
+            "dataScadenza": "2027-01-31",
             "url": "",
             "isPresaVisione": false,
             "isPresaAdesioneConfermata": false,
@@ -638,38 +835,43 @@
             "pvRichiesta": true,
             "listaAllegati": [
               {
-                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D9B6453D751B7BEB8E68AD163B2549C410A9F002A8910775AF650CEBEF0BFD5EB",
+                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D3DC26CC9367DDE087AADB825B79BADA90A9F002A8910775AF650CEBEF0BFD5EB",
                 "url": "https://s3.eu-south-1.amazonaws.com/produzione-eu-south-1-files-repo",
-                "path": "SS27735/WSX/BACHECA/2026/11/fd94a1c7-81cc-4755-8b26-891a789eab0e",
+                "path": "SS27735/WSX/BACHECA/2026/12/6dd6ebb7-e278-41af-bd6b-75aa48bcbed4",
                 "descrizioneFile": "",
-                "nomeFile": "timbro_Incontri pomeridiani scuola-famiglia dicembre 2026.pdf"
-              },
-              {
-                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D9B6453D751B7BEB8E68AD163B2549C416C750322989290BD95B17F8FE866254C",
-                "url": "https://s3.eu-south-1.amazonaws.com/produzione-eu-south-1-files-repo",
-                "path": "SS27735/WSX/BACHECA/2026/11/a9837b36-c442-4ffa-8fd9-7926ea988e80",
-                "descrizioneFile": "",
-                "nomeFile": "Incontri pomeridiani scuola-famiglia - Orario ricevimento docenti 2 e 3 dicembre 2026.pdf"
+                "nomeFile": "Laboratorio Premio Asimov 2027.pdf"
               }
             ],
             "operazione": "I",
-            "datEvento": "2026-11-28"
+            "datEvento": "2026-12-03"
           },
           {
-            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DD254BBDE020F6D602DD78A8BC0F1DA5B",
-            "categoria": "Avviso Vicepresidenza",
-            "messaggio": "Si comunica che il giorno 3 dicembre, dalle ore 12:10 alle ore 13:50, si svolgerà presso il nostro istituto la fase d’istituto delle Olimpiadi della Matematica (Giochi di Archimede) gara individuale.\nGli studenti partecipanti, i cui nominativi saranno comunicati con successiva circolare, saranno considerati \"fuori classe\" durante l'ultima ora di lezione e potranno uscire da scuola al termine della prova. Alla prova parteciperanno gli alunni iscritti al relativo progetto d'istituto (Olimpiadi di Matematica) e alunni selezionati dai docenti di Matematica di tutte le classi del liceo scientifico (1 alunno per classe, più eventuali alunni della stessa classe nel caso non si raggiunga il numero prefissato) fino al raggiungimento di circa 100 alunni. \nPer dare la possibilità agli studenti coinvolti di partecipare si prega di non fissare prove scritte e/o uscite in concomitanza dell'orario della prova.\nGli studenti interessati possono allenarsi scaricando i testi e le soluzioni delle edizioni passate dal sito ufficiale delle Olimpiadi della Matematica: https://olimpiadi.dm.unibo.it/le-gare/giochi-di-archimede/ \nSi ringrazia per la collaborazione.",
-            "autore": "G. PACIFICO",
-            "data": "2026-11-28",
-            "dataScadenza": "2026-12-03",
-            "url": "https://olimpiadi.dm.unibo.it/le-gare/giochi-di-archimede/",
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D830EEA423A18A1BC24ED3791122E72AD",
+            "categoria": "Comunicazioni segreteria alunni",
+            "messaggio": "Convocazione Assemblea di Istituto 9 dicembre 2026",
+            "autore": "Direzione/Segreteria",
+            "data": "2026-12-02",
+            "url": "",
             "isPresaVisione": false,
             "isPresaAdesioneConfermata": false,
             "adRichiesta": false,
-            "pvRichiesta": true,
-            "listaAllegati": [],
+            "pvRichiesta": false,
+            "listaAllegati": [
+              {
+                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DACD125B8FA5322C053C674914CAEF1E50A9F002A8910775AF650CEBEF0BFD5EB",
+                "url": "https://s3.eu-south-1.amazonaws.com/produzione-eu-south-1-files-repo",
+                "path": "SS27735/WSX/BACHECA/2026/12/3a9d2a5f-100d-4f5d-a84b-238b9ece8b1e",
+                "nomeFile": "Assemblea di Istituto 9 dicembre 2026-signed.pdf"
+              },
+              {
+                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DACD125B8FA5322C053C674914CAEF1E55F25361889BD3C4ABEA274BD8746FB8F",
+                "url": "https://s3.eu-south-1.amazonaws.com/produzione-eu-south-1-files-repo",
+                "path": "SS27735/WSX/BACHECA/2026/12/34a82443-90f8-4de6-9f0f-0d6ab5628db7",
+                "nomeFile": "timbro_Assemblea di Istituto 9 dicembre 2026-signed.pdf"
+              }
+            ],
             "operazione": "I",
-            "datEvento": "2026-11-28"
+            "datEvento": "2026-12-02"
           },
           {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DC541C6D4A4D4B39BA62732F681D66DCE",
@@ -879,22 +1081,6 @@
             "datEvento": "2026-11-07"
           },
           {
-            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D07CFA09A7137080D0CB02B352705FA4F",
-            "categoria": "Avvisi",
-            "messaggio": "Care studentesse e cari studenti, quest’anno il Natale al Liceo Artistico e al Liceo Scientifico si fa green, creativo e decisamente competitivo! Parte il primo *Christmas Contest* della scuola: ogni classe dovrà trasformarsi nel regno di Natale ma con una regola precisa: vale solo il riciclo creativo!\nTutto dovrà essere pronto entro *sabato 28 novembre*, giorno in cui i giudici passeranno a votare l’addobbo che saprà fondere meglio riciclo, ingegno e lavoro di squadra. La classe vincitrice otterrà un vantaggio molto interessante. Si ricorda che, se necessario, sulle pareti potrà essere usato solamente scotch carta e che la posa dell’addobbo non dovrà interferire con lo svolgimento delle lezioni. Ora tocca a voi: collaborate, divertitevi e fate valere il vostro ingegno! Il Dirigente Scolastico.",
-            "autore": "G. PACIFICO",
-            "data": "2026-11-07",
-            "dataScadenza": "2026-12-20",
-            "url": "",
-            "isPresaVisione": false,
-            "isPresaAdesioneConfermata": false,
-            "adRichiesta": false,
-            "pvRichiesta": true,
-            "listaAllegati": [],
-            "operazione": "I",
-            "datEvento": "2026-11-07"
-          },
-          {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D3E223C2786DBFD2096C032D3B5134319",
             "categoria": "Avviso Vicepresidenza",
             "messaggio": "Si comunica che lunedì 9 novembre 2026, alle ore 13:40, avrà inizio il corso extracurricolare \"Introduzione alla programmazione Python\". Le lezioni si terranno in Aula magna. Si allegano il programma del corso e l’elenco degli studenti partecipanti. Si ringrazia per la collaborazione. ",
@@ -1063,30 +1249,6 @@
             ],
             "operazione": "I",
             "datEvento": "2026-10-26"
-          },
-          {
-            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DED4CC656F401582EDC91BE8121A2F257",
-            "categoria": "Avviso Vicepresidenza",
-            "messaggio": "Si comunica che lunedì 9 novembre 2026 avrà inizio il corso “Introduzione alla programmazione con Python” (cfr. allegato), valido come attività di Formazione Scuola Lavoro. Il corso, della durata di 15 ore, per un totale di 7 incontri pomeridiani, sarà tenuto dal prof. Francesco Gallo. Per ulteriori informazioni è possibile contattare il prof. Gallo all’indirizzo mail francesco.gallo@bafileaq.com. Le adesioni vanno comunicate al link https://forms.gle/LtFJeAH827chvv4MA entro sabato 31 ottobre 2026. Si ringrazia per la collaborazione.",
-            "autore": "G. PACIFICO",
-            "data": "2026-10-24",
-            "dataScadenza": "2026-12-24",
-            "url": "https://forms.gle/LtFJeAH827chvv4MA",
-            "isPresaVisione": false,
-            "isPresaAdesioneConfermata": false,
-            "adRichiesta": false,
-            "pvRichiesta": true,
-            "listaAllegati": [
-              {
-                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DBDF8F01192AC104D32416C8ED7FAC9A10A9F002A8910775AF650CEBEF0BFD5EB",
-                "url": "https://s3.eu-south-1.amazonaws.com/produzione-eu-south-1-files-repo",
-                "path": "SS27735/WSX/BACHECA/2026/10/2771223b-8034-42eb-a86f-1df0524b1a7d",
-                "descrizioneFile": "",
-                "nomeFile": "Programma_corso_Python.pdf"
-              }
-            ],
-            "operazione": "I",
-            "datEvento": "2026-10-24"
           },
           {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115DB40A0EA11BC24B2E1CB2F780A5734817",
@@ -1624,30 +1786,6 @@
             "datEvento": "2026-09-23"
           },
           {
-            "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D86311D7FC17E0BB6B268A99C33406703",
-            "categoria": "Avviso Vicepresidenza",
-            "messaggio": "Si allega comunicazione Certificazioni Linguistiche Cambridge.\nAprire il link allegato alla seguente comunicazione e compilare.\nLe domande devono essere prodotte entro e non oltre il 10 ottobre 2026.",
-            "autore": "F. BUONCOMPAGNO",
-            "data": "2026-09-20",
-            "dataScadenza": "2026-12-12",
-            "url": "https://forms.gle/nFjoqa47bShgnCcU8",
-            "isPresaVisione": false,
-            "isPresaAdesioneConfermata": false,
-            "adRichiesta": false,
-            "pvRichiesta": true,
-            "listaAllegati": [
-              {
-                "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D8611ACB670675BDC944BC79753D18B092156ABC1C3DED5A85154BE12268ECCE9",
-                "url": "https://s3.eu-south-1.amazonaws.com/produzione-eu-south-1-files-repo",
-                "path": "SS27735/WSX/BACHECA/2026/09/cb9c1472-c142-45d1-9729-7c1d8c872e52",
-                "descrizioneFile": "",
-                "nomeFile": "timbro_certificazioni aprile (1).pdf"
-              }
-            ],
-            "operazione": "I",
-            "datEvento": "2026-09-20"
-          },
-          {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AE05C5A1EB5989E93A9AD5198EE28D7A45A9A1A8F0D0C86FE140AB870763C115D71E986A96E8690595B21B2B28A5738F4",
             "categoria": "Comunicazioni segreteria alunni",
             "messaggio": "Modalità di svolgimento della ricreazione Liceo Scientifico",
@@ -1936,6 +2074,45 @@
             "datEvento": "2026-10-20"
           },
           {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD11840099CCE254E2739BB8724C360E3ADAB1723F789FB6AE6B8B199CBFF97742318C65335D005024A34662A58495900B3BCC0F6BAC0B637C2C6492FCFAE0BAB3165340393BF98E1F6CBA0AA73BD81D2E77A01A21509441A411C8F2FF5945801F121B908036375FB48964E544A9B359309CEF60C61888B3BAAF937F9E306FE87C1F8834E33F7C5F6F419A206EA84D34AA2",
+            "codTipo": "V",
+            "codCodice": "8",
+            "prgVoto": 11,
+            "codVotoPratico": "S",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3",
+            "desMateria": "FISICA SCRITTO E ORALE",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564957AD9ABC36E2B3A697184F14070AA8F",
+            "docente": "C. MUCCIANTE",
+            "datGiorno": "2026-12-10",
+            "materia": {
+              "tscuMateriePK": {
+                "codMin": "SS27735",
+                "prgScuola": 2,
+                "numAnno": 2026,
+                "prgMateria": 5
+              },
+              "codMateria": "FIS",
+              "desDescrizione": "FISICA SCRITTO E ORALE",
+              "desDescrAbbrev": "FISICA",
+              "codSuddivisione": "SO",
+              "codTipo": "NO",
+              "flgCongelata": "N",
+              "flgConcorreMedia": "S",
+              "scrutinabile": false,
+              "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3"
+            },
+            "mese": 12,
+            "valore": 8,
+            "numMedia": 1,
+            "descrizioneVoto": "otto",
+            "descrizioneProva": "Verifica scritta di fisica concordata con la classe in data 2/12. Argomenti: forme di propagazione del calore, primo principio della termodinamica.",
+            "pkPeriodo": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A834937907534C4E8AF6DB675FDE4EEDBB2BD04D47BEED7B62E69383B317AB0C498956EE91157CAA12CD9AF873906A936BF544F0AA5AB",
+            "desCommento": "",
+            "faMenoMedia": "",
+            "operazione": "I",
+            "datEvento": "2026-12-10"
+          },
+          {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD11840099CCE254E2739BB8724C360E3ADAB1723F789FB6AE6B8B199CBFF97742318C65335D005024A34662A58495900B3BCC0F6BAC0B637C2C6492FCFAE0BAB3165340393BF98E1F6CBA0AA73BD81D2E793491C82B9164B7E4ADE5D3DDF82978A62213169C8F63B64C76D5DA95E146C426E84ED268120D0BCF70F182662DC5AB1298A30F4038FFBE4D067D9DCBE69E5B6",
             "codTipo": "V",
             "codCodice": "8-",
@@ -2130,6 +2307,47 @@
             "faMenoMedia": "",
             "operazione": "I",
             "datEvento": "2026-10-17"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD11840099CCE254E2739BB8724C360E3ADAB1723F789FB6AE6B8B199CBFF977423BBE4E1BDA05D2D4E42406F238CF666FBBCCE47247C8241394323C8452927D32082564A23D47A730C3CA70AE1DACEFE7E3B69E2101DE807EF1AD46277BB00D01321B908036375FB48964E544A9B359309E9B3AD8FA40820584C006E94068B2204F8834E33F7C5F6F419A206EA84D34AA2",
+            "codTipo": "V",
+            "codCodice": "7½",
+            "prgVoto": 20,
+            "codVotoPratico": "S",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD10503155A78E2AF4DB400F423864CDBF802144611A5346E610DA6315BFA21CBB9",
+            "desMateria": "LINGUA E LETTERATURA ITALIANA",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564E1AE86ACA7B1C390FE5228F311170AD5",
+            "docente": "M. ROTELLINI",
+            "datGiorno": "2026-12-11",
+            "materia": {
+              "tscuMateriePK": {
+                "codMin": "SS27735",
+                "prgScuola": 2,
+                "numAnno": 2026,
+                "prgMateria": 27
+              },
+              "codMateria": "LLI",
+              "desDescrizione": "LINGUA E LETTERATURA ITALIANA",
+              "desDescrAbbrev": "LINGUA E LETT. ITAL.",
+              "codSuddivisione": "SO",
+              "codTipo": "NO",
+              "flgCongelata": "N",
+              "flgConcorreMedia": "S",
+              "codMinisteriale": "M541",
+              "desClasseConcorso": "A050",
+              "scrutinabile": false,
+              "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD10503155A78E2AF4DB400F423864CDBF802144611A5346E610DA6315BFA21CBB9"
+            },
+            "mese": 12,
+            "valore": 7.5,
+            "numMedia": 1,
+            "descrizioneVoto": "sette e mezzo",
+            "descrizioneProva": "verifica su un canto dantesco",
+            "pkPeriodo": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A834937907534C4E8AF6DB675FDE4EEDBB2BD04D47BEED7B62E69383B317AB0C498956EE91157CAA12CD9AF873906A936BF544F0AA5AB",
+            "desCommento": "",
+            "faMenoMedia": "",
+            "operazione": "I",
+            "datEvento": "2026-12-11"
           },
           {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD11840099CCE254E2739BB8724C360E3ADAB1723F789FB6AE6B8B199CBFF977423BBE4E1BDA05D2D4E42406F238CF666FBBCCE47247C8241394323C8452927D32082564A23D47A730C3CA70AE1DACEFE7E6C674E9B6A5BBD26E376D83D2CEA25EC21B908036375FB48964E544A9B3593096E84ED268120D0BCF70F182662DC5AB10071965DA0301AD94F00415997E037B7",
@@ -2619,7 +2837,7 @@
         "profiloDisabilitato": false,
         "mediaPerPeriodo": {
           "1Q": {
-            "mediaGenerale": 8.18,
+            "mediaGenerale": 8.19,
             "listaMaterie": {
               "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1E4A1DF59D75AA3B093892FD3C7BD04332D1F1D2D47E45C338E3718BDAEC85CC3": {
                 "numValutazioniOrale": 1,
@@ -2673,12 +2891,12 @@
               },
               "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3": {
                 "numValutazioniOrale": 1,
-                "mediaMateria": 7.85,
-                "mediaScritta": 0,
-                "numVoti": 1,
-                "sumValori": 7.85,
+                "mediaMateria": 7.93,
+                "mediaScritta": 8,
+                "numVoti": 2,
+                "sumValori": 15.85,
                 "numValori": 0,
-                "numValutazioniScritto": 0,
+                "numValutazioniScritto": 1,
                 "mediaOrale": 7.85
               },
               "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD14FA0111792674C316C32BA5D2395B5BA02144611A5346E610DA6315BFA21CBB9": {
@@ -2715,16 +2933,17 @@
                 "numValutazioniOrale": 1,
                 "mediaMateria": 7.5,
                 "mediaScritta": 7.5,
-                "numVoti": 2,
-                "sumValori": 15,
+                "numVoti": 3,
+                "sumValori": 22.5,
                 "numValori": 0,
-                "numValutazioniScritto": 1,
+                "numValutazioniScritto": 2,
                 "mediaOrale": 7.5
               }
             },
             "mediaMese": {
               "10": 8.23,
-              "11": 8.15
+              "11": 8.18,
+              "12": 8.19
             }
           },
           "SF": {
@@ -2876,10 +3095,10 @@
             "mediaOrale": 8.15
           },
           "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3": {
-            "mediaMateria": 7.85,
-            "mediaScritta": 0,
-            "sumValori": 7.85,
-            "numVoti": 1,
+            "mediaMateria": 7.93,
+            "mediaScritta": 8,
+            "sumValori": 15.85,
+            "numVoti": 2,
             "numValori": 0,
             "mediaOrale": 7.85
           },
@@ -2910,8 +3129,8 @@
           "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD10503155A78E2AF4DB400F423864CDBF802144611A5346E610DA6315BFA21CBB9": {
             "mediaMateria": 7.5,
             "mediaScritta": 7.5,
-            "sumValori": 15,
-            "numVoti": 2,
+            "sumValori": 22.5,
+            "numVoti": 3,
             "numValori": 0,
             "mediaOrale": 7.5
           }
@@ -3087,6 +3306,41 @@
             "isFirmato": true,
             "operazione": "I",
             "datEvento": "2026-11-30",
+            "ora": 3,
+            "attivita": "Verifiche orali",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C436C0F704C753F8DE7B56E0FFB06A7D14B1058CD619730FEE68C8CE91F1A901B2734A1CFA0A8D79B9EDAB165A925C76C758EE3EC67D434F92329FF1429EA4DD471",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FEA13468F7C349C7120DBA7AC6240EF62D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "RELIGIONE CATTOLICA O ATTIVITA' ALTERNATIVA",
+            "datGiorno": "2026-12-14",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855648A8ABEDA43F662CCF790F62D0AC484A9",
+            "docente": "L. DI LUCA",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-14",
+            "ora": 3,
+            "attivita": "Verifiche orali",
+            "compiti": [
+              {
+                "compito": "Ripasso per verifiche orali ",
+                "dataConsegna": "2026-12-21"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C436C0F704C753F8DE7B56E0FFB06A7D14B1058CD619730FEE68C8CE91F1A901B275FBAFED5F46D2C2CC713FB7512A39A7B8EE3EC67D434F92329FF1429EA4DD471",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FEA13468F7C349C7120DBA7AC6240EF62D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "RELIGIONE CATTOLICA O ATTIVITA' ALTERNATIVA",
+            "datGiorno": "2026-12-21",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855648A8ABEDA43F662CCF790F62D0AC484A9",
+            "docente": "L. DI LUCA",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-21",
             "ora": 3,
             "attivita": "",
             "compiti": []
@@ -3538,6 +3792,51 @@
             "datEvento": "2026-12-01",
             "ora": 5,
             "attivita": "Gli argomenti antropologici sull'esistenza di Dio : la verità.il dovere.l'autotrascendenza.",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA27B756980ADF41864B0AE15F4B1EAA4BE3A459107FBFA871ACFE6BA6C626A8A6A7498031374D8531527CA306125B71AB2C64A7B7FB20227FB3EAF45626D7D83771ABBD06EAF5EBF2E1BE2046BC196761F",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1E4A1DF59D75AA3B093892FD3C7BD04332D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "FILOSOFIA",
+            "datGiorno": "2026-12-15",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855640969977DB303015CF7B7A64A225D3083",
+            "docente": "E. RIGHETTI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-15",
+            "ora": 4,
+            "attivita": "L'argomento \"ontologico\" di Anselmo. \nL' Atto puro d'essere in Tommaso",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA27B756980ADF41864B0AE15F4B1EAA4BE3A459107FBFA871ACFE6BA6C626A8A6A7498031374D8531527CA306125B71AB2C64A7B7FB20227FB3EAF45626D7D83772AFF0A7FD2CF7CC427C633C57893713A",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1E4A1DF59D75AA3B093892FD3C7BD04332D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "FILOSOFIA",
+            "datGiorno": "2026-12-15",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855640969977DB303015CF7B7A64A225D3083",
+            "docente": "E. RIGHETTI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-15",
+            "ora": 5,
+            "attivita": "Le cinque vie a Dio di Tommaso d'Aquino",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA27B756980ADF41864B0AE15F4B1EAA4BE3A459107FBFA871ACFE6BA6C626A8A6A7498031374D8531527CA306125B71AB2F25CD3B4B7DFB350BBA0D77EDBAF6A01A96134E96D39E25BCAB90951139B3E35",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1E4A1DF59D75AA3B093892FD3C7BD04332D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "FILOSOFIA",
+            "datGiorno": "2026-12-17",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855640969977DB303015CF7B7A64A225D3083",
+            "docente": "E. RIGHETTI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-17",
+            "ora": 2,
+            "attivita": "",
             "compiti": []
           },
           {
@@ -4351,6 +4650,189 @@
             ]
           },
           {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA242FCAA3049DC4BC526FE262FBFB9BCB23A459107FBFA871ACFE6BA6C626A8A6AC1DFB29C02A5234EFEE1D52BB0B64472E035776AB6421147C593E3BB530D52D0B72FF894CAC8926AA503B5612E39A882",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1F602391E7EAD9083FACD665F6AE89F922D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "MATEMATICA",
+            "datGiorno": "2026-12-04",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564EA44476D18FADFA0C80896A1157C8DD6",
+            "docente": "R. MORO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-04",
+            "ora": 1,
+            "attivita": "Interrogazioni ",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA242FCAA3049DC4BC526FE262FBFB9BCB23A459107FBFA871ACFE6BA6C626A8A6AC1DFB29C02A5234EFEE1D52BB0B64472E035776AB6421147C593E3BB530D52D0A96134E96D39E25BCAB90951139B3E35",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1F602391E7EAD9083FACD665F6AE89F922D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "MATEMATICA",
+            "datGiorno": "2026-12-04",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564EA44476D18FADFA0C80896A1157C8DD6",
+            "docente": "R. MORO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-04",
+            "ora": 2,
+            "attivita": "Formula di bisezione per seno, coseno,  tangente.\nEquazioni di secondo grado con un solo termine goniometrico",
+            "compiti": [
+              {
+                "compito": "Es. Pag. 169 n. 132,134,135,137,137,138,149,152\nPag. 165 n. 70,71,72,74",
+                "dataConsegna": "2026-12-07"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA242FCAA3049DC4BC526FE262FBFB9BCB23A459107FBFA871ACFE6BA6C626A8A6AC1DFB29C02A5234EFEE1D52BB0B64472F107FA7D538CB3C8B8872DBE5D2D18D51ABBD06EAF5EBF2E1BE2046BC196761F",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1F602391E7EAD9083FACD665F6AE89F922D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "MATEMATICA",
+            "datGiorno": "2026-12-07",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564EA44476D18FADFA0C80896A1157C8DD6",
+            "docente": "R. MORO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-07",
+            "ora": 4,
+            "attivita": "",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA242FCAA3049DC4BC526FE262FBFB9BCB23A459107FBFA871ACFE6BA6C626A8A6AC1DFB29C02A5234EFEE1D52BB0B64472BF8821983483CEF52A7179680D9BA00EB72FF894CAC8926AA503B5612E39A882",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1F602391E7EAD9083FACD665F6AE89F922D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "MATEMATICA",
+            "datGiorno": "2026-12-11",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564EA44476D18FADFA0C80896A1157C8DD6",
+            "docente": "R. MORO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-11",
+            "ora": 1,
+            "attivita": "Interrogazioni ",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA242FCAA3049DC4BC526FE262FBFB9BCB23A459107FBFA871ACFE6BA6C626A8A6AC1DFB29C02A5234EFEE1D52BB0B64472BF8821983483CEF52A7179680D9BA00EA96134E96D39E25BCAB90951139B3E35",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1F602391E7EAD9083FACD665F6AE89F922D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "MATEMATICA",
+            "datGiorno": "2026-12-11",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564EA44476D18FADFA0C80896A1157C8DD6",
+            "docente": "R. MORO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-11",
+            "ora": 2,
+            "attivita": "Equazioni goniometriche di secondo grado.\n",
+            "compiti": [
+              {
+                "compito": "Es. Pag. 167 n. 112,114\nPag. 173 n. 205,206,207,210,211\nPag. 183 n. 344",
+                "dataConsegna": "2026-12-14"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA242FCAA3049DC4BC526FE262FBFB9BCB23A459107FBFA871ACFE6BA6C626A8A6AC1DFB29C02A5234EFEE1D52BB0B64472C1A939BAFC6E70F2F738B37D3362267A1ABBD06EAF5EBF2E1BE2046BC196761F",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1F602391E7EAD9083FACD665F6AE89F922D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "MATEMATICA",
+            "datGiorno": "2026-12-14",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564EA44476D18FADFA0C80896A1157C8DD6",
+            "docente": "R. MORO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-14",
+            "ora": 4,
+            "attivita": "Equazioni di secondo grado con termine misto omogenee e non omogenee.\nEquazioni di primo grado omogenee",
+            "compiti": [
+              {
+                "compito": "Es. Pag. 180 n. 303,305,307,310,312,313,318",
+                "dataConsegna": "2026-12-15"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA242FCAA3049DC4BC526FE262FBFB9BCB23A459107FBFA871ACFE6BA6C626A8A6AC1DFB29C02A5234EFEE1D52BB0B64472C64A7B7FB20227FB3EAF45626D7D8377B72FF894CAC8926AA503B5612E39A882",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1F602391E7EAD9083FACD665F6AE89F922D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "MATEMATICA",
+            "datGiorno": "2026-12-15",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564EA44476D18FADFA0C80896A1157C8DD6",
+            "docente": "R. MORO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-15",
+            "ora": 1,
+            "attivita": "Esercitazione ",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA242FCAA3049DC4BC526FE262FBFB9BCB23A459107FBFA871ACFE6BA6C626A8A6AC1DFB29C02A5234EFEE1D52BB0B64472F6473C6CD21E9BF775583CE37FBC33A8B72FF894CAC8926AA503B5612E39A882",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1F602391E7EAD9083FACD665F6AE89F922D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "MATEMATICA",
+            "datGiorno": "2026-12-18",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564EA44476D18FADFA0C80896A1157C8DD6",
+            "docente": "R. MORO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-18",
+            "ora": 1,
+            "attivita": "Compito di matematica ",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA242FCAA3049DC4BC526FE262FBFB9BCB23A459107FBFA871ACFE6BA6C626A8A6AC1DFB29C02A5234EFEE1D52BB0B64472F6473C6CD21E9BF775583CE37FBC33A8A96134E96D39E25BCAB90951139B3E35",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1F602391E7EAD9083FACD665F6AE89F922D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "MATEMATICA",
+            "datGiorno": "2026-12-18",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564EA44476D18FADFA0C80896A1157C8DD6",
+            "docente": "R. MORO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-18",
+            "ora": 2,
+            "attivita": "Compito di matematica ",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA242FCAA3049DC4BC526FE262FBFB9BCB23A459107FBFA871ACFE6BA6C626A8A6AC1DFB29C02A5234EFEE1D52BB0B64472ABE33A8257319F9012498F2953B5146F1ABBD06EAF5EBF2E1BE2046BC196761F",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1F602391E7EAD9083FACD665F6AE89F922D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "MATEMATICA",
+            "datGiorno": "2026-12-21",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564EA44476D18FADFA0C80896A1157C8DD6",
+            "docente": "R. MORO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-21",
+            "ora": 4,
+            "attivita": "",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA242FCAA3049DC4BC526FE262FBFB9BCB23A459107FBFA871ACFE6BA6C626A8A6AC1DFB29C02A5234EFEE1D52BB0B6447265202E2D41E84C71BEB97E6AD9A05E22B72FF894CAC8926AA503B5612E39A882",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1F602391E7EAD9083FACD665F6AE89F922D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "MATEMATICA",
+            "datGiorno": "2026-12-22",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564EA44476D18FADFA0C80896A1157C8DD6",
+            "docente": "R. MORO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-22",
+            "ora": 1,
+            "attivita": "Le funzioni lineari e il metodo dell'angolo aggiunto",
+            "compiti": [
+              {
+                "compito": "Pag. 83B problema 2\nes. pag. 174 n. 219, 224, 232\npag. 182 n. 332\npag. 212 n. 19,20,22,24,25,27,30,32",
+                "dataConsegna": "2027-01-08"
+              }
+            ]
+          },
+          {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA219E1B2BB94892283C75D68D281B27B183A459107FBFA871ACFE6BA6C626A8A6AC84741607BE41C69198299F180DB009168C5BB5DBB87943C5F39F9376E6487ED2AFF0A7FD2CF7CC427C633C57893713A",
             "desUrl": "",
             "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3",
@@ -4966,6 +5448,176 @@
             ]
           },
           {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA219E1B2BB94892283C75D68D281B27B183A459107FBFA871ACFE6BA6C626A8A6AC84741607BE41C69198299F180DB009158D66D2C6CCA3CB0562259CB4CDCCCAE2AFF0A7FD2CF7CC427C633C57893713A",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "FISICA SCRITTO E ORALE",
+            "datGiorno": "2026-12-02",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564957AD9ABC36E2B3A697184F14070AA8F",
+            "docente": "C. MUCCIANTE",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-02",
+            "ora": 5,
+            "attivita": "Correzione degli esercizi di fine cap. 12 assegnati per casa di preparazione alla verifica scritta. Svolgimento collegiale guidato dell'es. pag. 486 n. 107.",
+            "compiti": [
+              {
+                "compito": "Amaldi Vol.1: es. pag. 489 n. 141.",
+                "dataConsegna": "2026-12-03"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA219E1B2BB94892283C75D68D281B27B183A459107FBFA871ACFE6BA6C626A8A6AC84741607BE41C69198299F180DB0091777D768A458DE648F5426EA0F6DFC8642AFF0A7FD2CF7CC427C633C57893713A",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "FISICA SCRITTO E ORALE",
+            "datGiorno": "2026-12-03",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564957AD9ABC36E2B3A697184F14070AA8F",
+            "docente": "C. MUCCIANTE",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-03",
+            "ora": 5,
+            "attivita": "Svolgimento collegiale guidato degli esercizi assegnati per casa e di preparazione alla verifica scritta del 10/12. Mappa concettuale alla lavagna di ripasso sul primo principio nelle trasformazioni termodinamiche. ",
+            "compiti": [
+              {
+                "compito": "Svolgere gli esercizi proposti nel file dal titolo \"Problemi per sabato 05.12.26\" condiviso su Classroom.",
+                "dataConsegna": "2026-12-05"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA219E1B2BB94892283C75D68D281B27B183A459107FBFA871ACFE6BA6C626A8A6AC84741607BE41C69198299F180DB009149D40C421B8C42AD01AE4B84824D80292C2668D6A70FC2C63CB25511EDCDD751",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "FISICA SCRITTO E ORALE",
+            "datGiorno": "2026-12-05",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564957AD9ABC36E2B3A697184F14070AA8F",
+            "docente": "C. MUCCIANTE",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-05",
+            "ora": 3,
+            "attivita": "Correzione collegiale guidata degli esercizi di fine capitolo 12 assegnati per casa. Ripasso sulla conduzione del calore e sul postulato di Fourier.",
+            "compiti": [
+              {
+                "compito": "Svolgere l'esercizio proposto nel file dal titolo \"Problema per mercoledì 09.12 di preparazione al compito\".\nStudiare i seguenti file:\n- file dal titolo \"Svolgimento esercizi cicli termodinamici triangolari\";\n- file dal titolo \"Svolgimento problemi 2 e 3 assegnati per oggi 5.12\".\nTutto il materiale didattico annoverato è disponibile nella Classroom di fisica.",
+                "dataConsegna": "2026-12-09"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA219E1B2BB94892283C75D68D281B27B183A459107FBFA871ACFE6BA6C626A8A6AC84741607BE41C69198299F180DB00913BF2BFEF9DF71A199D1966B106F2403A2AFF0A7FD2CF7CC427C633C57893713A",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "FISICA SCRITTO E ORALE",
+            "datGiorno": "2026-12-09",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564957AD9ABC36E2B3A697184F14070AA8F",
+            "docente": "C. MUCCIANTE",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-09",
+            "ora": 5,
+            "attivita": "Svolgimento collegiale degli esercizi assegnati per casa di preparazione alla verifica scritta di domani, 10/12, di fine cap. 12.",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA219E1B2BB94892283C75D68D281B27B183A459107FBFA871ACFE6BA6C626A8A6AC84741607BE41C69198299F180DB00914BE29BDB1840DFEFDFC1B9585733C5512AFF0A7FD2CF7CC427C633C57893713A",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "FISICA SCRITTO E ORALE",
+            "datGiorno": "2026-12-10",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564957AD9ABC36E2B3A697184F14070AA8F",
+            "docente": "C. MUCCIANTE",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-10",
+            "ora": 5,
+            "attivita": "Verifica scritta di fisica concordata con la classe in data 2/12. Argomenti: propagazione del calore, primo principio della termodinamica (cap. 12).",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA219E1B2BB94892283C75D68D281B27B183A459107FBFA871ACFE6BA6C626A8A6AC84741607BE41C69198299F180DB00917BCDA3AEE8CB6D948FFF5DF2110AA6582C2668D6A70FC2C63CB25511EDCDD751",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "FISICA SCRITTO E ORALE",
+            "datGiorno": "2026-12-12",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564957AD9ABC36E2B3A697184F14070AA8F",
+            "docente": "C. MUCCIANTE",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-12",
+            "ora": 3,
+            "attivita": "Riconsegna delle verifiche scritte: visione correzioni, valutazioni e commenti. Svolgimento collegiale degli esercizi del compito in classe.",
+            "compiti": [
+              {
+                "compito": "Rispondere alle domande proposte nel file dal titolo \"Questionario su Introduzione al 2°principio della termodinamica per 16.12.26\" condiviso su Classroom.",
+                "dataConsegna": "2026-12-16"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA219E1B2BB94892283C75D68D281B27B183A459107FBFA871ACFE6BA6C626A8A6AC84741607BE41C69198299F180DB0091E12F939AEE7DD1C59D8CDAC461FE2AB62AFF0A7FD2CF7CC427C633C57893713A",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "FISICA SCRITTO E ORALE",
+            "datGiorno": "2026-12-16",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564957AD9ABC36E2B3A697184F14070AA8F",
+            "docente": "C. MUCCIANTE",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-16",
+            "ora": 5,
+            "attivita": "Equazione fondamentale della termologia e calorimetria. Macchine termiche. Secondo principio della termodinamica secondo Kelvin e secondo Clausius.",
+            "compiti": [
+              {
+                "compito": "Riorganizzazione e studio degli appunti.\nAmaldi vol.1: studiare da pag. 493 a pag. 496 (par. \"l'equivalenza degli enunciati di Kelvin e Clausius\", escluso).",
+                "dataConsegna": "2026-12-17"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA219E1B2BB94892283C75D68D281B27B183A459107FBFA871ACFE6BA6C626A8A6AC84741607BE41C69198299F180DB0091F25CD3B4B7DFB350BBA0D77EDBAF6A012AFF0A7FD2CF7CC427C633C57893713A",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "FISICA SCRITTO E ORALE",
+            "datGiorno": "2026-12-17",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564957AD9ABC36E2B3A697184F14070AA8F",
+            "docente": "C. MUCCIANTE",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-17",
+            "ora": 5,
+            "attivita": "Secondo principio della termodinamica: cicli diretti e inversi; bilancio energetico di una macchina termica a ciclo diretto, il rendimento. La macchina termica ideale: il ciclo di Carnot. Cenni sul ciclo Otto e sul ciclo Diesel. ",
+            "compiti": [
+              {
+                "compito": "Amaldi vol.1: studiare pag. 500-501 (ciclo di Carnot); leggere dispensa condivisa su Classroom dal titolo \"Ciclo Otto_Ciclo Diesel\".",
+                "dataConsegna": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA219E1B2BB94892283C75D68D281B27B183A459107FBFA871ACFE6BA6C626A8A6AC84741607BE41C69198299F180DB0091F6629386A6AA1CE5DA0628D17A421B1A2C2668D6A70FC2C63CB25511EDCDD751",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3",
+            "materia": "FISICA SCRITTO E ORALE",
+            "datGiorno": "2026-12-19",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564957AD9ABC36E2B3A697184F14070AA8F",
+            "docente": "C. MUCCIANTE",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-19",
+            "ora": 3,
+            "attivita": "Recap sul ciclo di Carnot, il rendimento della macchina termica ideale, il teorema di Carnot. Il terzo principio della termodinamica. Macchina di Carnot inversa, la macchina frigorifera, il coefficiente di prestazione COP. Introduzione all'entropia.",
+            "compiti": [
+              {
+                "compito": "Svolgere i compiti riportati nel file dal titolo \"Compiti di Fisica per le vacanze di Natale per il 07.01.27\", condiviso su Classroom.\n",
+                "dataConsegna": "2027-01-07"
+              }
+            ]
+          },
+          {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C43095DDA6AA175C0B46427D52B68972494899971735E1F8E731FAF4BEE3FFB89E04B77CD46051B3059C8D9FC68F7A8EDC0D1571E7B27F0E68CED33235BB3E4F942",
             "desUrl": "",
             "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD17C0F84856DE6310E8E275879BC659D2502144611A5346E610DA6315BFA21CBB9",
@@ -5344,6 +5996,100 @@
                 "dataConsegna": "2026-12-05"
               }
             ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C43095DDA6AA175C0B46427D52B68972494899971735E1F8E731FAF4BEE3FFB89E099CF7B235243DE2D02A562D5C2C3163FD1571E7B27F0E68CED33235BB3E4F942",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD17C0F84856DE6310E8E275879BC659D2502144611A5346E610DA6315BFA21CBB9",
+            "materia": "INFORMATICA",
+            "datGiorno": "2026-12-05",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855642EE729857C976A220EC3AC45187B31F0",
+            "docente": "V. MILANI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-05",
+            "ora": 1,
+            "attivita": "Verifiche orali: Sebastiani, Masciovecchio. Correzione esercizio per casa",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C43095DDA6AA175C0B46427D52B68972494899971735E1F8E731FAF4BEE3FFB89E099CF7B235243DE2D02A562D5C2C3163FB18B85B0F686EB6C24253DF8D583A7F0",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD17C0F84856DE6310E8E275879BC659D2502144611A5346E610DA6315BFA21CBB9",
+            "materia": "INFORMATICA",
+            "datGiorno": "2026-12-05",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855642EE729857C976A220EC3AC45187B31F0",
+            "docente": "V. MILANI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-05",
+            "ora": 2,
+            "attivita": "Operazioni relazionali: proiezione, selezione e congiunzione",
+            "compiti": [
+              {
+                "compito": "Studiare da pag 405 a pag 407, rifare l'esercizio di fine pag 407 fino a pag 410 e fare gli esericizi di pag 425 n. 14 e n. 15 anche modello logico-relazionale",
+                "dataConsegna": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C43095DDA6AA175C0B46427D52B68972494899971735E1F8E731FAF4BEE3FFB89E0A28E6D8FF49AC939397CD85F500A7100D1571E7B27F0E68CED33235BB3E4F942",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD17C0F84856DE6310E8E275879BC659D2502144611A5346E610DA6315BFA21CBB9",
+            "materia": "INFORMATICA",
+            "datGiorno": "2026-12-12",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855642EE729857C976A220EC3AC45187B31F0",
+            "docente": "V. MILANI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-12",
+            "ora": 1,
+            "attivita": "Verifica scritta su progettazione di un DataBase",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C43095DDA6AA175C0B46427D52B68972494899971735E1F8E731FAF4BEE3FFB89E0A28E6D8FF49AC939397CD85F500A7100B18B85B0F686EB6C24253DF8D583A7F0",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD17C0F84856DE6310E8E275879BC659D2502144611A5346E610DA6315BFA21CBB9",
+            "materia": "INFORMATICA",
+            "datGiorno": "2026-12-12",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855642EE729857C976A220EC3AC45187B31F0",
+            "docente": "V. MILANI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-12",
+            "ora": 2,
+            "attivita": "",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C43095DDA6AA175C0B46427D52B68972494899971735E1F8E731FAF4BEE3FFB89E0C1503769891925FE516662A1A252EB1AD1571E7B27F0E68CED33235BB3E4F942",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD17C0F84856DE6310E8E275879BC659D2502144611A5346E610DA6315BFA21CBB9",
+            "materia": "INFORMATICA",
+            "datGiorno": "2026-12-19",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855642EE729857C976A220EC3AC45187B31F0",
+            "docente": "V. MILANI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-19",
+            "ora": 1,
+            "attivita": "Il linguaggio SQL: Caratteristiche e uso. DDL, DML, DCL, QL. Clausole: Select, From, Where",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C43095DDA6AA175C0B46427D52B68972494899971735E1F8E731FAF4BEE3FFB89E0C1503769891925FE516662A1A252EB1AB18B85B0F686EB6C24253DF8D583A7F0",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD17C0F84856DE6310E8E275879BC659D2502144611A5346E610DA6315BFA21CBB9",
+            "materia": "INFORMATICA",
+            "datGiorno": "2026-12-19",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855642EE729857C976A220EC3AC45187B31F0",
+            "docente": "V. MILANI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-19",
+            "ora": 2,
+            "attivita": "Verifiche orali: Izzidin, Russo",
+            "compiti": []
           },
           {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C434B58D809C26D28F377938959B00F367530015FDA376A08A6C2D99C2F0EF24A77A2B4A9B5EA20B33D301A51E1838C0D271ABBD06EAF5EBF2E1BE2046BC196761F",
@@ -6287,6 +7033,235 @@
             "compiti": []
           },
           {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C434B58D809C26D28F377938959B00F36758FD3D81F27C7ECBB4D71B7AC74491DCA41E10CA2384B3608A8FF19740960E4F7D1571E7B27F0E68CED33235BB3E4F942",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1312F4D72E0DC5C7B60488467F7D0817802144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE NATURALI",
+            "datGiorno": "2026-12-02",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE8556434E56CBCFA90AA46ACF73E58E0D6B54A",
+            "docente": "S. BACCELLA",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-02",
+            "ora": 1,
+            "attivita": "CHIMICA: l'equilibrio e il prodotto di solubilità. Risoluzione di problemi ",
+            "compiti": [
+              {
+                "compito": "CHIMICA: studiare fino a pag. 501 con problemi su misura 19.3, esercizi a pag. 509 dal n. 61 al n.65, n. 71 e 72 e a pag. 510 n.79.",
+                "dataConsegna": "2026-12-09"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C434B58D809C26D28F377938959B00F36758FD3D81F27C7ECBB4D71B7AC74491DCA41E10CA2384B3608A8FF19740960E4F7B18B85B0F686EB6C24253DF8D583A7F0",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1312F4D72E0DC5C7B60488467F7D0817802144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE NATURALI",
+            "datGiorno": "2026-12-02",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE8556434E56CBCFA90AA46ACF73E58E0D6B54A",
+            "docente": "S. BACCELLA",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-02",
+            "ora": 2,
+            "attivita": "Verifiche orali",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C434B58D809C26D28F377938959B00F36758FD3D81F27C7ECBB4D71B7AC74491DCA36C26444C3E5D7DC38448C73AE2B50FFD1571E7B27F0E68CED33235BB3E4F942",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1312F4D72E0DC5C7B60488467F7D0817802144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE NATURALI",
+            "datGiorno": "2026-12-03",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE8556434E56CBCFA90AA46ACF73E58E0D6B54A",
+            "docente": "S. BACCELLA",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-03",
+            "ora": 1,
+            "attivita": "GEOSCIENZE: le rocce sedimentarie e il processo di sedimentazione, degradazione fisica e chimica, il carsismo.",
+            "compiti": [
+              {
+                "compito": "GEOSCIENZE: studiare fino a pag.56 e pag. 58: le caratteristiche delle rocce sedimentarie e il processo sedimentario; la degradazione meteorica e l'erosione, degradazione fisica e disfacimento, il carsismo ( fare riferimento alle prime 15 slide \"Le rocce sedimentarie\" su classroom)",
+                "dataConsegna": "2026-12-09"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C434B58D809C26D28F377938959B00F36758FD3D81F27C7ECBB4D71B7AC74491DCA82952B5B1C6187C5647C1DBFA7C47F3CD1571E7B27F0E68CED33235BB3E4F942",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1312F4D72E0DC5C7B60488467F7D0817802144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE NATURALI",
+            "datGiorno": "2026-12-09",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE8556434E56CBCFA90AA46ACF73E58E0D6B54A",
+            "docente": "S. BACCELLA",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-09",
+            "ora": 1,
+            "attivita": "CHIMICA: l'effetto della temperatura e dello ione comune sulla solubilità di più soluti.",
+            "compiti": [
+              {
+                "compito": "CHIMICA: studiare fino a pag.72 e leggere la scheda a pag 503, Esercizi a pag. 509 n.58-66-67-73, pag. 355 n 37-39-41, pag. 356 n.63-64-68",
+                "dataConsegna": "2026-12-14"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C434B58D809C26D28F377938959B00F36758FD3D81F27C7ECBB4D71B7AC74491DCA82952B5B1C6187C5647C1DBFA7C47F3CB18B85B0F686EB6C24253DF8D583A7F0",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1312F4D72E0DC5C7B60488467F7D0817802144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE NATURALI",
+            "datGiorno": "2026-12-09",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE8556434E56CBCFA90AA46ACF73E58E0D6B54A",
+            "docente": "S. BACCELLA",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-09",
+            "ora": 2,
+            "attivita": "Risoluzione di problemi sul prodotto ionico e la solubilità. Verifiche orali.",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C434B58D809C26D28F377938959B00F36758FD3D81F27C7ECBB4D71B7AC74491DCAD6407F50E3FEBD72B056AA25F66F7602D1571E7B27F0E68CED33235BB3E4F942",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1312F4D72E0DC5C7B60488467F7D0817802144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE NATURALI",
+            "datGiorno": "2026-12-10",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE8556434E56CBCFA90AA46ACF73E58E0D6B54A",
+            "docente": "S. BACCELLA",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-10",
+            "ora": 1,
+            "attivita": "GEOSCIENZE. Il processo sedimentario: trasporto, sedimentazione e litogenesi o diagenesi. Sedimenti stratificati e omogenei. La facies.",
+            "compiti": [
+              {
+                "compito": "GEOSCIENZE: studiare fino a pag.61, approfondirre sulle slide, ripasso delle rocce magmatiche",
+                "dataConsegna": "2026-12-15"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C434B58D809C26D28F377938959B00F36758FD3D81F27C7ECBB4D71B7AC74491DCA3948EAADC3B862196FAD0B23422DA8F8460EE515B84A75923B14A30C447F5386",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1312F4D72E0DC5C7B60488467F7D0817802144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE NATURALI",
+            "datGiorno": "2026-12-14",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE8556434E56CBCFA90AA46ACF73E58E0D6B54A",
+            "docente": "S. BACCELLA",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-14",
+            "ora": 5,
+            "attivita": "CHIMICA: ripasso sui concetti fondamentali per risolvere i problemi sull'equilibrio chimico, la solubilità e l'effetto dello ione comune.",
+            "compiti": [
+              {
+                "compito": "CHIMICA: ripasso del cap. 19 ed esercizi di allenamento a piacere sul file condiviso (completo di soluzioni) sulla classroom. ",
+                "dataConsegna": "2026-12-16"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C434B58D809C26D28F377938959B00F36758FD3D81F27C7ECBB4D71B7AC74491DCA387A0A0DC5C4AFD73C5A90914BDCD3CA7D0AFAE5569326DBEB8A2373ACD0E177",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1312F4D72E0DC5C7B60488467F7D0817802144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE NATURALI",
+            "datGiorno": "2026-12-15",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE8556434E56CBCFA90AA46ACF73E58E0D6B54A",
+            "docente": "S. BACCELLA",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-15",
+            "ora": 3,
+            "attivita": "",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C434B58D809C26D28F377938959B00F36758FD3D81F27C7ECBB4D71B7AC74491DCAA85DE1237ED7D15F5255CAFAF85C8624D1571E7B27F0E68CED33235BB3E4F942",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1312F4D72E0DC5C7B60488467F7D0817802144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE NATURALI",
+            "datGiorno": "2026-12-16",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE8556434E56CBCFA90AA46ACF73E58E0D6B54A",
+            "docente": "S. BACCELLA",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-16",
+            "ora": 1,
+            "attivita": "Esercizi di allenamento per la preparazione della verifica scritta.",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C434B58D809C26D28F377938959B00F36758FD3D81F27C7ECBB4D71B7AC74491DCAA85DE1237ED7D15F5255CAFAF85C8624B18B85B0F686EB6C24253DF8D583A7F0",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1312F4D72E0DC5C7B60488467F7D0817802144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE NATURALI",
+            "datGiorno": "2026-12-16",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE8556434E56CBCFA90AA46ACF73E58E0D6B54A",
+            "docente": "S. BACCELLA",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-16",
+            "ora": 2,
+            "attivita": "Esercizi di allenamento per la preparazione della verifica scritta. Verifiche orali",
+            "compiti": [
+              {
+                "compito": "CHIMICA/GEOSCIENZE: prepararsi per la verifica scritta ripassando il Cap. 19 di chimica e le rocce magmatiche e sedimentarie di geoscienze. Esercitarsi con il file di allenamento condiviso sulla classroom  e ripassare geoscienze con le slide condivise su classroom \"Le rocce magmatiche\" e \"Le rocce sedimentarie\"",
+                "dataConsegna": "2026-12-17"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C434B58D809C26D28F377938959B00F36758FD3D81F27C7ECBB4D71B7AC74491DCA68BD3DDE75D6C52AD0C115674A2100CED1571E7B27F0E68CED33235BB3E4F942",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1312F4D72E0DC5C7B60488467F7D0817802144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE NATURALI",
+            "datGiorno": "2026-12-17",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE8556434E56CBCFA90AA46ACF73E58E0D6B54A",
+            "docente": "S. BACCELLA",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-17",
+            "ora": 1,
+            "attivita": "Verifica scritta SN1.2: l'equilibrio chimico, composti e nomenclatura, le rocce magmatiche e le rocce sedimentarie",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C434B58D809C26D28F377938959B00F36758FD3D81F27C7ECBB4D71B7AC74491DCA25C7EAD6317A27D61A6FC275ABE89CA0460EE515B84A75923B14A30C447F5386",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1312F4D72E0DC5C7B60488467F7D0817802144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE NATURALI",
+            "datGiorno": "2026-12-21",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE8556434E56CBCFA90AA46ACF73E58E0D6B54A",
+            "docente": "S. BACCELLA",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-21",
+            "ora": 5,
+            "attivita": "LABORATORIO: osservazione e riconoscimento di rocce e minerali",
+            "compiti": [
+              {
+                "compito": "GEOSCIENZE: ripasso",
+                "dataConsegna": "2027-01-07"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C434B58D809C26D28F377938959B00F36758FD3D81F27C7ECBB4D71B7AC74491DCA9630251B6EF8657E1DBE69E7D6B9A3547D0AFAE5569326DBEB8A2373ACD0E177",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1312F4D72E0DC5C7B60488467F7D0817802144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE NATURALI",
+            "datGiorno": "2026-12-22",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE8556434E56CBCFA90AA46ACF73E58E0D6B54A",
+            "docente": "S. BACCELLA",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-22",
+            "ora": 3,
+            "attivita": "Verifica scritta di recupero per gli assenti. ",
+            "compiti": []
+          },
+          {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C4355B80A6F711E791FBF14805DA5D56C791AB445608CD998F59169658120D2BF720B899DE8AD12CCADA67453C979733C4C7D0AFAE5569326DBEB8A2373ACD0E177",
             "desUrl": "",
             "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1B405FD65EA473E3F6A0E4A92B092B02A02144611A5346E610DA6315BFA21CBB9",
@@ -6533,6 +7508,96 @@
             "datEvento": "2026-11-26",
             "ora": 2,
             "attivita": "verifiche.La Gloriosa Rivoluzione Inglese",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C4355B80A6F711E791FBF14805DA5D56C791AB445608CD998F59169658120D2BF7236C26444C3E5D7DC38448C73AE2B50FFB18B85B0F686EB6C24253DF8D583A7F0",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1B405FD65EA473E3F6A0E4A92B092B02A02144611A5346E610DA6315BFA21CBB9",
+            "materia": "STORIA",
+            "datGiorno": "2026-12-03",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855640969977DB303015CF7B7A64A225D3083",
+            "docente": "E. RIGHETTI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-03",
+            "ora": 2,
+            "attivita": "l'Europa ed il mondo agli inizi del Settecento",
+            "compiti": [
+              {
+                "compito": "v erifica scritta di storia,studiare gli ultimi tre capitoli del volume 1 in aggiunta volume 2 da pag.11 a pag. 23",
+                "dataConsegna": "2026-12-16"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C4355B80A6F711E791FBF14805DA5D56C791AB445608CD998F59169658120D2BF7282952B5B1C6187C5647C1DBFA7C47F3C7D0AFAE5569326DBEB8A2373ACD0E177",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1B405FD65EA473E3F6A0E4A92B092B02A02144611A5346E610DA6315BFA21CBB9",
+            "materia": "STORIA",
+            "datGiorno": "2026-12-09",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855640969977DB303015CF7B7A64A225D3083",
+            "docente": "E. RIGHETTI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-09",
+            "ora": 3,
+            "attivita": "la crescita demografica di inizio 1700.La società di Antico Regime.verifica",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C4355B80A6F711E791FBF14805DA5D56C791AB445608CD998F59169658120D2BF72D6407F50E3FEBD72B056AA25F66F7602B18B85B0F686EB6C24253DF8D583A7F0",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1B405FD65EA473E3F6A0E4A92B092B02A02144611A5346E610DA6315BFA21CBB9",
+            "materia": "STORIA",
+            "datGiorno": "2026-12-10",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855640969977DB303015CF7B7A64A225D3083",
+            "docente": "E. RIGHETTI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-10",
+            "ora": 2,
+            "attivita": "La condizione socio-politica inglese agli inizi del 1700 e l'inizio della prima rivoluzione industriale",
+            "compiti": [
+              {
+                "compito": "si rende noto che gli ultimi due capitoli del volume 2 di storia saranno oggetto,insieme ai precedenti,delle verifiche",
+                "dataConsegna": "2026-12-16"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C4355B80A6F711E791FBF14805DA5D56C791AB445608CD998F59169658120D2BF72A85DE1237ED7D15F5255CAFAF85C86247D0AFAE5569326DBEB8A2373ACD0E177",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1B405FD65EA473E3F6A0E4A92B092B02A02144611A5346E610DA6315BFA21CBB9",
+            "materia": "STORIA",
+            "datGiorno": "2026-12-16",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855640969977DB303015CF7B7A64A225D3083",
+            "docente": "E. RIGHETTI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-16",
+            "ora": 3,
+            "attivita": "verifiche",
+            "compiti": [
+              {
+                "compito": "in questa data ci saranno le verifiche di Storia per gli assenti del giorno 16. Si dovranno studiare i capitoli 16  17  18 del primo volume ed il capitolo 1 del secondo volume.",
+                "dataConsegna": "2026-12-22"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA29F3FC8DB737B58BBB8ED2FC941CB0C4355B80A6F711E791FBF14805DA5D56C791AB445608CD998F59169658120D2BF729630251B6EF8657E1DBE69E7D6B9A354460EE515B84A75923B14A30C447F5386",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1B405FD65EA473E3F6A0E4A92B092B02A02144611A5346E610DA6315BFA21CBB9",
+            "materia": "STORIA",
+            "datGiorno": "2026-12-22",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855640969977DB303015CF7B7A64A225D3083",
+            "docente": "E. RIGHETTI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-22",
+            "ora": 5,
+            "attivita": "verifiche",
             "compiti": []
           },
           {
@@ -7237,6 +8302,26 @@
             ]
           },
           {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D32092F30D18E3C547134C360BED1776F96C0AD3128C16F25E383877F8676469520958D66D2C6CCA3CB0562259CB4CDCCCAE1ABBD06EAF5EBF2E1BE2046BC196761F",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD10503155A78E2AF4DB400F423864CDBF802144611A5346E610DA6315BFA21CBB9",
+            "materia": "LINGUA E LETTERATURA ITALIANA",
+            "datGiorno": "2026-12-02",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564E1AE86ACA7B1C390FE5228F311170AD5",
+            "docente": "M. ROTELLINI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-02",
+            "ora": 4,
+            "attivita": "Commedia, Purg: conclusione lettura e spiegazione canto I.\nLa figura di Catone Uticense, suicida eletto a guardiano del Purgatorio.",
+            "compiti": [
+              {
+                "compito": "Parafrasi e analisi canto I.",
+                "dataConsegna": "2026-12-16"
+              }
+            ]
+          },
+          {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D32092F30D18E3C547134C360BED1776F96C0AD3128C16F25E383877F86764695209E035776AB6421147C593E3BB530D52D02C2668D6A70FC2C63CB25511EDCDD751",
             "desUrl": "",
             "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD10503155A78E2AF4DB400F423864CDBF802144611A5346E610DA6315BFA21CBB9",
@@ -7244,17 +8329,47 @@
             "datGiorno": "2026-12-04",
             "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564E1AE86ACA7B1C390FE5228F311170AD5",
             "docente": "M. ROTELLINI",
-            "isFirmato": false,
+            "isFirmato": true,
             "operazione": "I",
             "datEvento": "2026-12-04",
             "ora": 3,
-            "attivita": "C. Beccaria, Dei delitti e delle pene (passo scelto)",
+            "attivita": "L'illuminismo lombardo.\nC. Beccaria, Dei delitti e delle pene:l'inutilità della tortura",
             "compiti": [
               {
                 "compito": "C. Beccaria, Dei delitti e delle pene, p.197-199",
-                "dataConsegna": "2026-12-15"
+                "dataConsegna": "2026-12-09"
               }
             ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D32092F30D18E3C547134C360BED1776F96C0AD3128C16F25E383877F86764695209E035776AB6421147C593E3BB530D52D01ABBD06EAF5EBF2E1BE2046BC196761F",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD10503155A78E2AF4DB400F423864CDBF802144611A5346E610DA6315BFA21CBB9",
+            "materia": "LINGUA E LETTERATURA ITALIANA",
+            "datGiorno": "2026-12-04",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564E1AE86ACA7B1C390FE5228F311170AD5",
+            "docente": "M. ROTELLINI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-04",
+            "ora": 4,
+            "attivita": "verifica orale",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D32092F30D18E3C547134C360BED1776F96C0AD3128C16F25E383877F867646952093BF2BFEF9DF71A199D1966B106F2403A1ABBD06EAF5EBF2E1BE2046BC196761F",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD10503155A78E2AF4DB400F423864CDBF802144611A5346E610DA6315BFA21CBB9",
+            "materia": "LINGUA E LETTERATURA ITALIANA",
+            "datGiorno": "2026-12-09",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564E1AE86ACA7B1C390FE5228F311170AD5",
+            "docente": "M. ROTELLINI",
+            "isFirmato": false,
+            "operazione": "I",
+            "datEvento": "2026-12-09",
+            "ora": 4,
+            "attivita": "letteratura: verifica orale",
+            "compiti": []
           },
           {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D32092F30D18E3C547134C360BED1776F96C0AD3128C16F25E383877F86764695209BF8821983483CEF52A7179680D9BA00E2C2668D6A70FC2C63CB25511EDCDD751",
@@ -7264,11 +8379,41 @@
             "datGiorno": "2026-12-11",
             "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564E1AE86ACA7B1C390FE5228F311170AD5",
             "docente": "M. ROTELLINI",
-            "isFirmato": false,
+            "isFirmato": true,
             "operazione": "I",
             "datEvento": "2026-12-11",
             "ora": 3,
             "attivita": "verifica scritta : analisi ed interpretazione di un passo della Commedia ",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D32092F30D18E3C547134C360BED1776F96C0AD3128C16F25E383877F86764695209BF8821983483CEF52A7179680D9BA00E1ABBD06EAF5EBF2E1BE2046BC196761F",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD10503155A78E2AF4DB400F423864CDBF802144611A5346E610DA6315BFA21CBB9",
+            "materia": "LINGUA E LETTERATURA ITALIANA",
+            "datGiorno": "2026-12-11",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564E1AE86ACA7B1C390FE5228F311170AD5",
+            "docente": "M. ROTELLINI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-11",
+            "ora": 4,
+            "attivita": "verifica scritta",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D32092F30D18E3C547134C360BED1776F96C0AD3128C16F25E383877F86764695209C64A7B7FB20227FB3EAF45626D7D8377A96134E96D39E25BCAB90951139B3E35",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD10503155A78E2AF4DB400F423864CDBF802144611A5346E610DA6315BFA21CBB9",
+            "materia": "LINGUA E LETTERATURA ITALIANA",
+            "datGiorno": "2026-12-15",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564E1AE86ACA7B1C390FE5228F311170AD5",
+            "docente": "M. ROTELLINI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-15",
+            "ora": 2,
+            "attivita": "letteratura: verifica orale",
             "compiti": []
           },
           {
@@ -7279,11 +8424,46 @@
             "datGiorno": "2026-12-16",
             "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564E1AE86ACA7B1C390FE5228F311170AD5",
             "docente": "M. ROTELLINI",
-            "isFirmato": false,
+            "isFirmato": true,
             "operazione": "I",
             "datEvento": "2026-12-16",
             "ora": 4,
-            "attivita": "Verifica orale (Commedia)",
+            "attivita": "Verifica orale ",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D32092F30D18E3C547134C360BED1776F96C0AD3128C16F25E383877F86764695209F6473C6CD21E9BF775583CE37FBC33A82C2668D6A70FC2C63CB25511EDCDD751",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD10503155A78E2AF4DB400F423864CDBF802144611A5346E610DA6315BFA21CBB9",
+            "materia": "LINGUA E LETTERATURA ITALIANA",
+            "datGiorno": "2026-12-18",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564E1AE86ACA7B1C390FE5228F311170AD5",
+            "docente": "M. ROTELLINI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-18",
+            "ora": 3,
+            "attivita": "Verifica orale.\nKant: che cos'è l'illuminismo?\nGli intellettuali, le accademie, i giornali.\nP. Verri, Il processo agli untori.",
+            "compiti": [
+              {
+                "compito": "studiare pp.147 e 150; pp. 199-203.\nRecuperare la definizione kantiana di illuminismo e commentarla",
+                "dataConsegna": "2026-12-22"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D32092F30D18E3C547134C360BED1776F96C0AD3128C16F25E383877F8676469520965202E2D41E84C71BEB97E6AD9A05E22A96134E96D39E25BCAB90951139B3E35",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD10503155A78E2AF4DB400F423864CDBF802144611A5346E610DA6315BFA21CBB9",
+            "materia": "LINGUA E LETTERATURA ITALIANA",
+            "datGiorno": "2026-12-22",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564E1AE86ACA7B1C390FE5228F311170AD5",
+            "docente": "M. ROTELLINI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-22",
+            "ora": 2,
+            "attivita": "Restituzione delle verifiche scritte",
             "compiti": []
           },
           {
@@ -7836,6 +9016,131 @@
             "compiti": []
           },
           {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D320CD4C174DA644EA0D8ACED6F2AFB5CE22980C92167F2E2E1CE8DB9DAEE8E6911D36C26444C3E5D7DC38448C73AE2B50FF7D0AFAE5569326DBEB8A2373ACD0E177",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD14FA0111792674C316C32BA5D2395B5BA02144611A5346E610DA6315BFA21CBB9",
+            "materia": "LINGUA E CULTURA INGLESE",
+            "datGiorno": "2026-12-03",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564559C253DC70614EEF831A0771B06CA62",
+            "docente": "M. DE FELICIS",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-03",
+            "ora": 3,
+            "attivita": "Verifiche orali.",
+            "compiti": [
+              {
+                "compito": "Fare es p.134 n.1,2,3,4",
+                "dataConsegna": "2026-12-10"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D320CD4C174DA644EA0D8ACED6F2AFB5CE22980C92167F2E2E1CE8DB9DAEE8E6911DD6407F50E3FEBD72B056AA25F66F76027D0AFAE5569326DBEB8A2373ACD0E177",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD14FA0111792674C316C32BA5D2395B5BA02144611A5346E610DA6315BFA21CBB9",
+            "materia": "LINGUA E CULTURA INGLESE",
+            "datGiorno": "2026-12-10",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564559C253DC70614EEF831A0771B06CA62",
+            "docente": "M. DE FELICIS",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-10",
+            "ora": 3,
+            "attivita": "Ripasso per verifiche orali",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D320CD4C174DA644EA0D8ACED6F2AFB5CE22980C92167F2E2E1CE8DB9DAEE8E6911D6081A77540F8EDE1DF1638D28C3743B2460EE515B84A75923B14A30C447F5386",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD14FA0111792674C316C32BA5D2395B5BA02144611A5346E610DA6315BFA21CBB9",
+            "materia": "LINGUA E CULTURA INGLESE",
+            "datGiorno": "2026-12-11",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564559C253DC70614EEF831A0771B06CA62",
+            "docente": "M. DE FELICIS",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-11",
+            "ora": 5,
+            "attivita": "Verifica orale. Ripasso con es pp.137-138, es p.139 n.1,2,3",
+            "compiti": [
+              {
+                "compito": "Terminare es p.139 n.3",
+                "dataConsegna": "2026-12-12"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D320CD4C174DA644EA0D8ACED6F2AFB5CE22980C92167F2E2E1CE8DB9DAEE8E6911DA28E6D8FF49AC939397CD85F500A7100ADBA4451A8FE6F28A160646910DFD9A1",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD14FA0111792674C316C32BA5D2395B5BA02144611A5346E610DA6315BFA21CBB9",
+            "materia": "LINGUA E CULTURA INGLESE",
+            "datGiorno": "2026-12-12",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564559C253DC70614EEF831A0771B06CA62",
+            "docente": "M. DE FELICIS",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-12",
+            "ora": 4,
+            "attivita": "Verifica orale, traduzione di Satan's Speech p.134, correzione es p.135 n.2,3.",
+            "compiti": [
+              {
+                "compito": "Tradurre oralmente p.134 (aiutandosi anche con la traduzione pubblicata su clasroom) e fare es p.135 n.5 (solamente domande 2,3,4,5)",
+                "dataConsegna": "2026-12-17"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D320CD4C174DA644EA0D8ACED6F2AFB5CE22980C92167F2E2E1CE8DB9DAEE8E6911D68BD3DDE75D6C52AD0C115674A2100CE7D0AFAE5569326DBEB8A2373ACD0E177",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD14FA0111792674C316C32BA5D2395B5BA02144611A5346E610DA6315BFA21CBB9",
+            "materia": "LINGUA E CULTURA INGLESE",
+            "datGiorno": "2026-12-17",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564559C253DC70614EEF831A0771B06CA62",
+            "docente": "M. DE FELICIS",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-17",
+            "ora": 3,
+            "attivita": "",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D320CD4C174DA644EA0D8ACED6F2AFB5CE22980C92167F2E2E1CE8DB9DAEE8E6911DA868B77C4B2C7AD7EDBDB0D4A67B4A45460EE515B84A75923B14A30C447F5386",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD14FA0111792674C316C32BA5D2395B5BA02144611A5346E610DA6315BFA21CBB9",
+            "materia": "LINGUA E CULTURA INGLESE",
+            "datGiorno": "2026-12-18",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564559C253DC70614EEF831A0771B06CA62",
+            "docente": "M. DE FELICIS",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-18",
+            "ora": 5,
+            "attivita": "Ripasso degli argomenti per verifica scritta",
+            "compiti": [
+              {
+                "compito": "Ripasso argomenti svolti di letteratura per verifica scritta",
+                "dataConsegna": "2026-12-19"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA2BCCE47247C8241394323C8452927D320CD4C174DA644EA0D8ACED6F2AFB5CE22980C92167F2E2E1CE8DB9DAEE8E6911DC1503769891925FE516662A1A252EB1AADBA4451A8FE6F28A160646910DFD9A1",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD14FA0111792674C316C32BA5D2395B5BA02144611A5346E610DA6315BFA21CBB9",
+            "materia": "LINGUA E CULTURA INGLESE",
+            "datGiorno": "2026-12-19",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564559C253DC70614EEF831A0771B06CA62",
+            "docente": "M. DE FELICIS",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-19",
+            "ora": 4,
+            "attivita": "Verifica scritta",
+            "compiti": []
+          },
+          {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA27B756980ADF41864B0AE15F4B1EAA4BE4519E2E10C71522010E20B8FF1CA35209C4D6AFBA3435C9DC0343CB58F276BC2B14F9ABFC9AD4C83DFA39D54370A7A07ADBA4451A8FE6F28A160646910DFD9A1",
             "desUrl": "",
             "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1C47833FD5D85D14E285B6287FA00BA1402144611A5346E610DA6315BFA21CBB9",
@@ -8053,6 +9358,81 @@
             "datEvento": "2026-11-26",
             "ora": 4,
             "attivita": "",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA27B756980ADF41864B0AE15F4B1EAA4BE4519E2E10C71522010E20B8FF1CA35209C4D6AFBA3435C9DC0343CB58F276BC236C26444C3E5D7DC38448C73AE2B50FFADBA4451A8FE6F28A160646910DFD9A1",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1C47833FD5D85D14E285B6287FA00BA1402144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE MOTORIE E SPORTIVE",
+            "datGiorno": "2026-12-03",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564F5AA439D868892DA8ADE304A7F50CA0F",
+            "docente": "R. DI STEFANO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-03",
+            "ora": 4,
+            "attivita": "Floorball\n",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA27B756980ADF41864B0AE15F4B1EAA4BE4519E2E10C71522010E20B8FF1CA35209C4D6AFBA3435C9DC0343CB58F276BC299CF7B235243DE2D02A562D5C2C3163F460EE515B84A75923B14A30C447F5386",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1C47833FD5D85D14E285B6287FA00BA1402144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE MOTORIE E SPORTIVE",
+            "datGiorno": "2026-12-05",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564F5AA439D868892DA8ADE304A7F50CA0F",
+            "docente": "R. DI STEFANO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-05",
+            "ora": 5,
+            "attivita": "Pallamano ",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA27B756980ADF41864B0AE15F4B1EAA4BE4519E2E10C71522010E20B8FF1CA35209C4D6AFBA3435C9DC0343CB58F276BC2D6407F50E3FEBD72B056AA25F66F7602ADBA4451A8FE6F28A160646910DFD9A1",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1C47833FD5D85D14E285B6287FA00BA1402144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE MOTORIE E SPORTIVE",
+            "datGiorno": "2026-12-10",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564F5AA439D868892DA8ADE304A7F50CA0F",
+            "docente": "R. DI STEFANO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-10",
+            "ora": 4,
+            "attivita": "Floorball ",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA27B756980ADF41864B0AE15F4B1EAA4BE4519E2E10C71522010E20B8FF1CA35209C4D6AFBA3435C9DC0343CB58F276BC2A28E6D8FF49AC939397CD85F500A7100460EE515B84A75923B14A30C447F5386",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1C47833FD5D85D14E285B6287FA00BA1402144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE MOTORIE E SPORTIVE",
+            "datGiorno": "2026-12-12",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564F5AA439D868892DA8ADE304A7F50CA0F",
+            "docente": "R. DI STEFANO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-12",
+            "ora": 5,
+            "attivita": "Circuito sportivo",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA27B756980ADF41864B0AE15F4B1EAA4BE4519E2E10C71522010E20B8FF1CA35209C4D6AFBA3435C9DC0343CB58F276BC268BD3DDE75D6C52AD0C115674A2100CEADBA4451A8FE6F28A160646910DFD9A1",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1C47833FD5D85D14E285B6287FA00BA1402144611A5346E610DA6315BFA21CBB9",
+            "materia": "SCIENZE MOTORIE E SPORTIVE",
+            "datGiorno": "2026-12-17",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564F5AA439D868892DA8ADE304A7F50CA0F",
+            "docente": "R. DI STEFANO",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-17",
+            "ora": 4,
+            "attivita": "Fondamentali della pallavolo",
             "compiti": []
           },
           {
@@ -8429,6 +9809,97 @@
             "compiti": []
           },
           {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA27B756980ADF41864B0AE15F4B1EAA4BECD4C174DA644EA0D8ACED6F2AFB5CE22D90228B0FE3B5A45EA3301004551B10DF107FA7D538CB3C8B8872DBE5D2D18D5B72FF894CAC8926AA503B5612E39A882",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1C843DE700DC6A47EF08445EE3AF27A8A02144611A5346E610DA6315BFA21CBB9",
+            "materia": "DISEGNO E STORIA DELL'ARTE",
+            "datGiorno": "2026-12-07",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855646897C381FCC9409428D5C749A678637D",
+            "docente": "C. GENTILE",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-07",
+            "ora": 1,
+            "attivita": "",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA27B756980ADF41864B0AE15F4B1EAA4BECD4C174DA644EA0D8ACED6F2AFB5CE22D90228B0FE3B5A45EA3301004551B10DF107FA7D538CB3C8B8872DBE5D2D18D5A96134E96D39E25BCAB90951139B3E35",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1C843DE700DC6A47EF08445EE3AF27A8A02144611A5346E610DA6315BFA21CBB9",
+            "materia": "DISEGNO E STORIA DELL'ARTE",
+            "datGiorno": "2026-12-07",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855646897C381FCC9409428D5C749A678637D",
+            "docente": "C. GENTILE",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-07",
+            "ora": 2,
+            "attivita": "",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA27B756980ADF41864B0AE15F4B1EAA4BECD4C174DA644EA0D8ACED6F2AFB5CE22D90228B0FE3B5A45EA3301004551B10DC1A939BAFC6E70F2F738B37D3362267AB72FF894CAC8926AA503B5612E39A882",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1C843DE700DC6A47EF08445EE3AF27A8A02144611A5346E610DA6315BFA21CBB9",
+            "materia": "DISEGNO E STORIA DELL'ARTE",
+            "datGiorno": "2026-12-14",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855646897C381FCC9409428D5C749A678637D",
+            "docente": "C. GENTILE",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-14",
+            "ora": 1,
+            "attivita": "Verifiche orali.",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA27B756980ADF41864B0AE15F4B1EAA4BECD4C174DA644EA0D8ACED6F2AFB5CE22D90228B0FE3B5A45EA3301004551B10DC1A939BAFC6E70F2F738B37D3362267AA96134E96D39E25BCAB90951139B3E35",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1C843DE700DC6A47EF08445EE3AF27A8A02144611A5346E610DA6315BFA21CBB9",
+            "materia": "DISEGNO E STORIA DELL'ARTE",
+            "datGiorno": "2026-12-14",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855646897C381FCC9409428D5C749A678637D",
+            "docente": "C. GENTILE",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-14",
+            "ora": 2,
+            "attivita": "",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA27B756980ADF41864B0AE15F4B1EAA4BECD4C174DA644EA0D8ACED6F2AFB5CE22D90228B0FE3B5A45EA3301004551B10DABE33A8257319F9012498F2953B5146FB72FF894CAC8926AA503B5612E39A882",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1C843DE700DC6A47EF08445EE3AF27A8A02144611A5346E610DA6315BFA21CBB9",
+            "materia": "DISEGNO E STORIA DELL'ARTE",
+            "datGiorno": "2026-12-21",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855646897C381FCC9409428D5C749A678637D",
+            "docente": "C. GENTILE",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-21",
+            "ora": 1,
+            "attivita": "Guarino Guarini: Chiesa di San Lorenzo; Cappella della Sacra Sindone.",
+            "compiti": [
+              {
+                "compito": "Pag. 66/69.",
+                "dataConsegna": "2026-12-22"
+              }
+            ]
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA27B756980ADF41864B0AE15F4B1EAA4BECD4C174DA644EA0D8ACED6F2AFB5CE22D90228B0FE3B5A45EA3301004551B10DABE33A8257319F9012498F2953B5146FA96134E96D39E25BCAB90951139B3E35",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1C843DE700DC6A47EF08445EE3AF27A8A02144611A5346E610DA6315BFA21CBB9",
+            "materia": "DISEGNO E STORIA DELL'ARTE",
+            "datGiorno": "2026-12-21",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855646897C381FCC9409428D5C749A678637D",
+            "docente": "C. GENTILE",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-21",
+            "ora": 2,
+            "attivita": "",
+            "compiti": []
+          },
+          {
             "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA242FCAA3049DC4BC526FE262FBFB9BCB26203AC100945E0E652481CA06379770612CF8E60BA7DBA8B7CA4DD3BCCBA769F66D8C2A683F558B50666AE19979D4B7344487E20D61EE0DA83057D98A3390EC0",
             "desUrl": "",
             "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1092025ADE7CAEA311186C3EB5E6056E702144611A5346E610DA6315BFA21CBB9",
@@ -8490,7 +9961,7 @@
             "datGiorno": "2026-12-18",
             "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE85564E1AE86ACA7B1C390FE5228F311170AD5",
             "docente": "M. ROTELLINI",
-            "isFirmato": false,
+            "isFirmato": true,
             "operazione": "I",
             "datEvento": "2026-12-18",
             "ora": 4,
@@ -8545,6 +10016,36 @@
             "datEvento": "2026-10-23",
             "ora": 4,
             "attivita": "la classe è in palestra per seguire la  propaganda elettorale",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA242FCAA3049DC4BC526FE262FBFB9BCB26203AC100945E0E652481CA0637977061AB445608CD998F59169658120D2BF7241E10CA2384B3608A8FF19740960E4F77D0AFAE5569326DBEB8A2373ACD0E177",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1092025ADE7CAEA311186C3EB5E6056E702144611A5346E610DA6315BFA21CBB9",
+            "materia": "EDUCAZIONE CIVICA",
+            "datGiorno": "2026-12-02",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855640969977DB303015CF7B7A64A225D3083",
+            "docente": "E. RIGHETTI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-02",
+            "ora": 3,
+            "attivita": "I Diritti umani",
+            "compiti": []
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD19A3EED092BC024873F736501448C2FA242FCAA3049DC4BC526FE262FBFB9BCB26203AC100945E0E652481CA0637977061AB445608CD998F59169658120D2BF729630251B6EF8657E1DBE69E7D6B9A354ADBA4451A8FE6F28A160646910DFD9A1",
+            "desUrl": "",
+            "pkMateria": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1092025ADE7CAEA311186C3EB5E6056E702144611A5346E610DA6315BFA21CBB9",
+            "materia": "EDUCAZIONE CIVICA",
+            "datGiorno": "2026-12-22",
+            "pkDocente": "C9E651D55BA80D11672DE4EE6D80915AAE95DA374DA184F2CF7FA7B1BDE855640969977DB303015CF7B7A64A225D3083",
+            "docente": "E. RIGHETTI",
+            "isFirmato": true,
+            "operazione": "I",
+            "datEvento": "2026-12-22",
+            "ora": 4,
+            "attivita": "",
             "compiti": []
           },
           {
@@ -8657,12 +10158,91 @@
             "nota": "Assenza",
             "datEvento": "2026-11-21",
             "operazione": "I"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD11840099CCE254E2739BB8724C360E3ADAB1723F789FB6AE6B8B199CBFF9774237531A5626C9BEAE4CA017346725EA012907A2EE741DBCCA0FB93F8E7378054A62D6AB92477359816DD0AF130A4B3A2A52DF0FB3D374904C3AAA8DC4E8557522C4F851B34138CE7753598FC9A512620A2EC270CD70EB25AD6B9D2B855DFB993D0",
+            "docente": "S. BACCELLA",
+            "codEvento": "A",
+            "data": "2026-12-02",
+            "daGiustificare": true,
+            "giustificata": "S",
+            "commentoGiustificazione": "assenza per motivo di salute ",
+            "dataGiustificazione": "2026-12-05",
+            "nota": "Assenza",
+            "datEvento": "2026-12-02",
+            "operazione": "I"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD11840099CCE254E2739BB8724C360E3ADAB1723F789FB6AE6B8B199CBFF9774237531A5626C9BEAE4CA017346725EA0124BD9CD047474D04DF6BEBC3285CFF5608DE38DB2B5B31229C5B35308A0249342B46634CD890ED519159C4C434C6BB31E11BB00089492EE2EFD150AAA79F5E211BA4ED80DCA447E49833785734CA6395B",
+            "docente": "L. DI LUCA",
+            "codEvento": "A",
+            "data": "2026-12-14",
+            "daGiustificare": true,
+            "giustificata": "S",
+            "commentoGiustificazione": "assenza per motivi di salute ",
+            "dataGiustificazione": "2026-12-15",
+            "nota": "Assenza",
+            "datEvento": "2026-12-14",
+            "operazione": "I"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD11840099CCE254E2739BB8724C360E3ADAB1723F789FB6AE6B8B199CBFF9774237531A5626C9BEAE4CA017346725EA0126CD0839C4AA7033155499F20FFF8A1E0AEC02824AF5EAB7C9F852435DC217C1AACC22EF271A306D72A98FE39DF0A7E632EE515A85AE1C483E1138D19177B2DD263CD6BD9AE3DB3DFB59E8A70794AE7E8",
+            "docente": "S. BACCELLA",
+            "codEvento": "I",
+            "data": "2026-12-17",
+            "descrizione": "Ingresso in 3^ ora",
+            "daGiustificare": false,
+            "giustificata": "N",
+            "commentoGiustificazione": "-",
+            "dataGiustificazione": "-",
+            "nota": "Ingresso in 3^ ora alle ore 10:10 - motivazione: Ingresso in 3^ ora",
+            "datEvento": "2026-12-17",
+            "operazione": "I"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD11840099CCE254E2739BB8724C360E3ADAB1723F789FB6AE6B8B199CBFF9774237531A5626C9BEAE4CA017346725EA012E72F7FEE8E5DDBD0C489AD342139E01816EDE863128F94CF90A120E7144E5C1C86BD7351A398CDB4B51696C22092803F9D11A88EE26532A25C4F91A59EF8718F95ED657AB78D8E1382EA230E19280D30",
+            "docente": "V. MILANI",
+            "codEvento": "A",
+            "data": "2026-12-19",
+            "daGiustificare": true,
+            "giustificata": "S",
+            "commentoGiustificazione": "assenza per motivi di salute ",
+            "dataGiustificazione": "2026-12-22",
+            "nota": "Assenza",
+            "datEvento": "2026-12-19",
+            "operazione": "I"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD11840099CCE254E2739BB8724C360E3ADAB1723F789FB6AE6B8B199CBFF9774237531A5626C9BEAE4CA017346725EA01283E91D63F802A74532B8055B316052C06F841606F2DFE8D22E26EB983A019A8FAB67845D4EF59A664691083A1CA81469632FB53844D10F5127638DFDB006511B1151963366227E6BD69552779451EFE5",
+            "docente": "C. GENTILE",
+            "codEvento": "A",
+            "data": "2026-12-21",
+            "daGiustificare": true,
+            "giustificata": "S",
+            "commentoGiustificazione": "assenza per motivi di salute ",
+            "dataGiustificazione": "2026-12-22",
+            "nota": "Assenza",
+            "datEvento": "2026-12-21",
+            "operazione": "I"
+          },
+          {
+            "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD11840099CCE254E2739BB8724C360E3ADAB1723F789FB6AE6B8B199CBFF9774237531A5626C9BEAE4CA017346725EA012C9E0F4AF73D10A09AE2C07BF1A5ECCFAB54653F247143D3D189B79A5D58260832FB6DE4CF451090DB29288288BCD90F071D34CFDBFEDE68AADA0EB577C8FC4C4BA4ED80DCA447E49833785734CA6395B",
+            "docente": "R. MORO",
+            "codEvento": "A",
+            "data": "2026-12-22",
+            "daGiustificare": true,
+            "giustificata": "S",
+            "commentoGiustificazione": "assenza per motivi di salute ",
+            "dataGiustificazione": "2026-12-22",
+            "nota": "Assenza",
+            "datEvento": "2026-12-22",
+            "operazione": "I"
           }
         ],
         "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD11840099CCE254E2739BB8724C360E3ADE27CF63310F4CA175632429FDB5F0A1D2D1F1D2D47E45C338E3718BDAEC85CC3",
         "mediaPeriodi": [
           {
-            "mediaGenerale": 8.18,
+            "mediaGenerale": 8.19,
             "materie": [
               {
                 "numValutazioniOrale": 1,
@@ -8701,11 +10281,11 @@
                 "numValutazioniOrale": 1,
                 "mediaMateria": 7.5,
                 "mediaScritta": 7.5,
-                "numVoti": 2,
-                "sumValori": 15,
+                "numVoti": 3,
+                "sumValori": 22.5,
                 "numValori": 0,
                 "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD10503155A78E2AF4DB400F423864CDBF802144611A5346E610DA6315BFA21CBB9",
-                "numValutazioniScritto": 1,
+                "numValutazioniScritto": 2,
                 "mediaOrale": 7.5
               },
               {
@@ -8732,13 +10312,13 @@
               },
               {
                 "numValutazioniOrale": 1,
-                "mediaMateria": 7.85,
-                "mediaScritta": 0,
-                "numVoti": 1,
-                "sumValori": 7.85,
+                "mediaMateria": 7.93,
+                "mediaScritta": 8,
+                "numVoti": 2,
+                "sumValori": 15.85,
                 "numValori": 0,
                 "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3",
-                "numValutazioniScritto": 0,
+                "numValutazioniScritto": 1,
                 "mediaOrale": 7.85
               },
               {
@@ -8779,12 +10359,16 @@
             "pk": "1Q",
             "mediaMese": [
               {
-                "valore": 8.15,
+                "valore": 8.23,
+                "mese": 10
+              },
+              {
+                "valore": 8.18,
                 "mese": 11
               },
               {
-                "valore": 8.23,
-                "mese": 10
+                "valore": 8.19,
+                "mese": 12
               }
             ]
           },
@@ -8907,7 +10491,7 @@
             "mediaMese": []
           },
           {
-            "mediaGenerale": 8.18,
+            "mediaGenerale": 8.19,
             "materie": [
               {
                 "numValutazioniOrale": 1,
@@ -8946,11 +10530,11 @@
                 "numValutazioniOrale": 1,
                 "mediaMateria": 7.5,
                 "mediaScritta": 7.5,
-                "numVoti": 2,
-                "sumValori": 15,
+                "numVoti": 3,
+                "sumValori": 22.5,
                 "numValori": 0,
                 "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD10503155A78E2AF4DB400F423864CDBF802144611A5346E610DA6315BFA21CBB9",
-                "numValutazioniScritto": 1,
+                "numValutazioniScritto": 2,
                 "mediaOrale": 7.5
               },
               {
@@ -8977,13 +10561,13 @@
               },
               {
                 "numValutazioniOrale": 1,
-                "mediaMateria": 7.85,
-                "mediaScritta": 0,
-                "numVoti": 1,
-                "sumValori": 7.85,
+                "mediaMateria": 7.93,
+                "mediaScritta": 8,
+                "numVoti": 2,
+                "sumValori": 15.85,
                 "numValori": 0,
                 "pk": "C9E651D55BA80D11672DE4EE6D80915AB87E8411B0E519DBD19A8349379075346258AA5D758A3CBDF4869003AE524DD1FA18ABCD3948C625C5FBA7C483CDC7422D1F1D2D47E45C338E3718BDAEC85CC3",
-                "numValutazioniScritto": 0,
+                "numValutazioniScritto": 1,
                 "mediaOrale": 7.85
               },
               {
@@ -9024,12 +10608,16 @@
             "pk": "*",
             "mediaMese": [
               {
-                "valore": 8.15,
+                "valore": 8.23,
+                "mese": 10
+              },
+              {
+                "valore": 8.18,
                 "mese": 11
               },
               {
-                "valore": 8.23,
-                "mese": 10
+                "valore": 8.19,
+                "mese": 12
               }
             ]
           }
